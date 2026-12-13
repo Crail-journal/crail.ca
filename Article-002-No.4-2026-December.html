@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems | CRAIL</title>
+<link href="https://crail.ca/Article-002-No.4-2026-December.html" rel="canonical"/>
+<meta content="The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems" name="citation_title"/>
+<meta content="Ryan Feller" name="citation_author"/>
+<meta content="Canadian Review of Artificial Intelligence, Law &amp; Society" name="citation_journal_title"/>
+<meta content="3111-458X" name="citation_issn"/>
+<meta content="1" name="citation_volume"/>
+<meta content="4" name="citation_issue"/>
+<meta content="2026/12" name="citation_publication_date"/>
+<meta content="en" name="citation_language"/>
+<meta content="https://crail.ca/Article-002-No.4-2026-December.pdf" name="citation_pdf_url"/>
+<link href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license"/>
+<meta content="An automated system can perform exactly as designed while undermining the obligations it was established to fulfill. This article distinguishes technical conformance, evidentiary reliability, and legitimate authority. Neither conformance nor evidentiary reliability, separately or together, establishes legitimate authority without a separately justified premise. Mathematical demonstrations show that individually admissible actions can become inadmissible in composition and that a locally admissible decision can eliminate an otherwise feasible path to fulfilling a subsequent obligation. Such foreclosure in a stated model does not, by itself, establish attributable responsibility, which requires separate examination of operative preservation duties, contemporaneous information availability, and obligations to obtain or communicate information. A constructed disclosure scenario, a unit-value allocation model, and a finite-horizon reference distinguish cumulative admissibility, constraint cost, and information-dependent continuation, including observation-conditioned policies and uniform first-action constraints. Computational examinations reproduce the reported results for the nineteen stipulated instances under both timing conventions and the arithmetic examples; the original solver and subsequent AI-assisted checks were exposed to expected outcomes and do not constitute blind human replication or general validation. Documented institutional cases illustrate practical correspondences without establishing counterfactual prevention. The institutional assessments are conditional premises, not solver outputs. A matched comparative protocol proposes to test whether constraint-indexed evidence relations improve complete, correct and timely reconstruction relative to competent alternatives, including detection of material decision-basis defects. That study has not been conducted." name="description"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems","author":[{"@type":"Person","name":"Ryan Feller","identifier":"https://orcid.org/0009-0000-7863-5792","affiliation":{"@type":"Organization","name":"Fork / Recomputable Evidence"}}],"datePublished":"2026-12","isPartOf":{"@type":"PublicationIssue","issueNumber":"4","isPartOf":{"@type":"PublicationVolume","volumeNumber":"1","isPartOf":{"@type":"Periodical","name":"Canadian Review of Artificial Intelligence, Law & Society","issn":"3111-458X"}}},"inLanguage":"en","license":"https://creativecommons.org/licenses/by-nc/4.0/","abstract":"An automated system can perform exactly as designed while undermining the obligations it was established to fulfill. This article distinguishes technical conformance, evidentiary reliability, and legitimate authority. Neither conformance nor evidentiary reliability, separately or together, establishes legitimate authority without a separately justified premise. Mathematical demonstrations show that individually admissible actions can become inadmissible in composition and that a locally admissible decision can eliminate an otherwise feasible path to fulfilling a subsequent obligation. Such foreclosure in a stated model does not, by itself, establish attributable responsibility, which requires separate examination of operative preservation duties, contemporaneous information availability, and obligations to obtain or communicate information. A constructed disclosure scenario, a unit-value allocation model, and a finite-horizon reference distinguish cumulative admissibility, constraint cost, and information-dependent continuation, including observation-conditioned policies and uniform first-action constraints. Computational examinations reproduce the reported results for the nineteen stipulated instances under both timing conventions and the arithmetic examples; the original solver and subsequent AI-assisted checks were exposed to expected outcomes and do not constitute blind human replication or general validation. Documented institutional cases illustrate practical correspondences without establishing counterfactual prevention. The institutional assessments are conditional premises, not solver outputs. A matched comparative protocol proposes to test whether constraint-indexed evidence relations improve complete, correct and timely reconstruction relative to competent alternatives, including detection of material decision-basis defects. That study has not been conducted.","keywords":"autonomous systems; AI governance; cumulative authorization; evidentiary reliability; institutional authority; nonanticipating policy; cumulative foreclosure","url":"https://crail.ca/Article-002-No.4-2026-December.html"}
+</script>
+<script async="" data-goatcounter="https://crail.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f6;color:#202733;font:17px/1.65 Georgia,serif}
+header{background:#071b35;color:white;text-align:center;padding:25px 16px;border-bottom:4px solid #b9983e}
+header a{color:white;text-decoration:none;font-size:38px;font-weight:bold}
+header p{margin:0}
+header small{color:#e1c985}
+main{max-width:960px;margin:24px auto;background:white;padding:clamp(20px,5vw,56px)}
+nav,.meta,.author,footer{font-family:Arial,sans-serif;font-size:15px}
+a{color:#174f8a;overflow-wrap:anywhere}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.2;color:#071b35;margin-top:0.5em}
+h2{font-size:23px;color:#071b35;margin-top:1.6em}
+h3{font-size:19px;color:#071b35;margin-top:1.4em}
+.author{margin:14px 0}
+.meta{color:#48566b}
+.abstract-box{background:#faf9f5;border-left:4px solid #b9983e;padding:12px 20px;margin:1.5em 0}
+footer{border-top:1px solid #d9dee7;margin-top:30px;padding-top:18px}
+a:focus-visible{outline:3px solid #b9983e;outline-offset:3px}
+.footnotes{font-size:0.9em;border-top:1px solid #d9dee7;margin-top:2em;padding-top:1em}
+.footnotes ol{padding-left:1.5em}
+.footnote-back{text-decoration:none}
+blockquote{margin:1em 0 1em 1.5em;padding-left:1em;border-left:3px solid #b9983e;color:#4a5568}
+table{border-collapse:collapse;width:100%;margin:1.5em 0;font-size:0.92em;display:block;overflow-x:auto}
+th,td{border:1px solid #d9dee7;padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f5f7fa;font-weight:600}
+ul,ol{padding-left:1.7em}
+p{margin:0.9em 0}
+strong{font-weight:600}
+em{font-style:italic}
+@media (max-width:600px){main{padding:16px}body{font-size:16px}}
+@media print{body{background:white}header{background:#071b35;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.table-caption{margin:1.4em 0 0.4em;color:#071b35} .table-caption+table{margin-top:0.5em} .reference{padding-left:1.7em;text-indent:-1.7em;font-size:0.94em} td p,th p{margin:0.25em 0} .abstract-box h2{margin-top:0.4em}
+</style>
+<meta content="Independent Researcher | Fork / Recomputable Evidence" name="citation_author_institution"/><meta content="autonomous systems; AI governance; cumulative authorization; evidentiary reliability; institutional authority; nonanticipating policy; cumulative foreclosure" name="citation_keywords"/><meta content="0009-0000-7863-5792" name="citation_author_orcid"/></head>
+<body>
+<header>
+<a href="https://crail.ca/">CRAIL</a>
+<p>Canadian Review of Artificial Intelligence, Law &amp; Society</p>
+<small>DIGITUS NON EST IUDICIUM</small>
+</header>
+<main><nav><a href="https://crail.ca/">Home</a> / <a href="https://crail.ca/issues.html">Issues · Vol. 1, No. 4</a> / Article 02</nav><p class="meta">Vol. 1 · No. 4 · December 2026</p><h1>The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems</h1><div class="author"><strong>Ryan Feller</strong><div>Independent Researcher | Fork / Recomputable Evidence<br/>ORCID: <a href="https://orcid.org/0009-0000-7863-5792">0009-0000-7863-5792</a><br/>USA</div></div><p class="meta">Published: December 2026<br/>ISSN: 3111-458X (Online)</p><p class="meta"><a href="https://crail.ca/Article-002-No.4-2026-December.pdf">Download PDF</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a></p><section class="abstract-box"><h2>Abstract</h2><p>An automated system can perform exactly as designed while undermining the obligations it was established to fulfill. This article distinguishes technical conformance, evidentiary reliability, and legitimate authority. Neither conformance nor evidentiary reliability, separately or together, establishes legitimate authority without a separately justified premise. Mathematical demonstrations show that individually admissible actions can become inadmissible in composition and that a locally admissible decision can eliminate an otherwise feasible path to fulfilling a subsequent obligation. Such foreclosure in a stated model does not, by itself, establish attributable responsibility, which requires separate examination of operative preservation duties, contemporaneous information availability, and obligations to obtain or communicate information. A constructed disclosure scenario, a unit-value allocation model, and a finite-horizon reference distinguish cumulative admissibility, constraint cost, and information-dependent continuation, including observation-conditioned policies and uniform first-action constraints. Computational examinations reproduce the reported results for the nineteen stipulated instances under both timing conventions and the arithmetic examples; the original solver and subsequent AI-assisted checks were exposed to expected outcomes and do not constitute blind human replication or general validation. Documented institutional cases illustrate practical correspondences without establishing counterfactual prevention. The institutional assessments are conditional premises, not solver outputs. A matched comparative protocol proposes to test whether constraint-indexed evidence relations improve complete, correct and timely reconstruction relative to competent alternatives, including detection of material decision-basis defects. That study has not been conducted.</p></section><p><strong>Keywords:</strong> autonomous systems; AI governance; cumulative authorization; evidentiary reliability; institutional authority; nonanticipating policy; cumulative foreclosure</p><!--Converted body content begins--><h2>1. Introduction: the limits of a correctly executed safeguard</h2><p>An automated system can perform exactly as designed while undermining the obligations it was established to fulfill. A system may faithfully execute its specification without establishing that the specification is legitimate, that its cumulative consequences remain permissible, or that its decisions preserve the possibility of fulfilling subsequent obligations. Conversely, identifying the loss of a feasible continuation does not, by itself, establish who was responsible for preventing that loss. These distinctions matter when institutions allocate resources, distribute information, restrict access, or interrupt service. The central contribution is a decision-level examination framework that separates modeled foreclosure from attributable responsibility, using mathematical demonstrations, controlled constructed scenarios, and documented institutional circumstances.</p><p>The term optimization paradox is used in its practical sense: an improvement that appears protective by a specified metric may undermine the broader conditions that justify the safeguard. It denotes a conditional tension, not a logical contradiction: a safeguard may improve by its stated measure while the institution loses the ability to justify, limit or contest the exercise of power. Success in one assurance dimension cannot substitute for another obligation. Accurate enforcement does not justify an unjustified rule; persistent refusal of duly authorized service is not necessarily safer merely because it avoids one class of wrongful action.</p><p>Three questions follow. Can a proposed action be judged within its relevant cumulative history, rather than only as an isolated operation? Can a valid historical determination remain inspectable without being reused as present authority? Can a safeguard be evaluated for its ability both to prevent impermissible effects and to preserve justified progression? These questions are related but require different evidence. A proof that software follows a rule answers the first-level technical question; an audit record can help reconstruct the decision; an institutional determination must address the basis and limits of the rule and the power of the person or body applying it.</p><p>The problem is particularly visible in interconnected autonomous workflows. A transformation can preserve bytes while changing their interpretation; an apparently valid approval may be bound to the wrong artifact; a release gate may correctly block one transmission while an alternate path creates the same consequence. A record of a successful replay can help demonstrate what the controller would do without proving that its decision was warranted or that an external action occurred. More reliable infrastructure may increase the speed and reach of the institution's actions, making these distinctions consequential rather than merely terminological.</p><p>This article proceeds as a conceptual and methodological inquiry. It uses targeted literature positioning, documented institutional correspondences, a disclosure counterexample, a fictional worked scenario and a complementary bounded allocation and horizon analysis. It sets out a prospective comparative research design and distinguishes mathematical results from empirical evaluation. It makes no prevalence claim about contemporary AI failures, offers no systematic literature review, and does not assert that existing rules engines lack the proposed safeguards. The question is how to make the obligations explicit and testable even where the components are familiar.</p><h2>2. Prior work and contribution boundaries</h2><h3>2.1 Optimization, proxies and institutional power</h3><p>The divergence of a metric from its intended objective is well established. Manheim and Garrabrant [4] distinguish mechanisms through which proxy optimization can undermine the objective that motivated measurement. Amodei et al. [5] identify several practical AI safety problems, including reward hacking and unintended side effects. Those accounts explain why technically effective optimization can fail to achieve the intended outcome. The present inquiry adds a separate question: even if the proxy accurately captures the objective and the executor implements it correctly, who is entitled to adopt that objective and impose its consequences?</p><p>A mandate can be implemented exactly yet be contested on grounds of legal competence, procedural fairness, proportionality or affected-party rights. The relevant non-entailment is that success in one assurance dimension cannot establish another without a valid bridging premise.</p><h3>2.2 Integrity, history and composition</h3><p>Clark and Wilson [9] placed commercial integrity policy, constrained transactions and separation of duties at the center of an influential security model. Their work already shows why an authorized identity and correct primitive operation are insufficient for meaningful integrity. Brewer and Nash [10] show how access can be constrained by earlier accesses, making history a substantive part of authorization rather than merely an audit trail. Lunt [11] distinguishes aggregation and inference problems in information security. Differential privacy provides a rigorous account of how privacy guarantees compose across releases under specified assumptions [12]. These are established antecedents, not discoveries of this article.</p><p>The worked scenario below uses a deliberately simple count-differencing restriction. It is not a differential privacy guarantee and does not inherit one. Its purpose is to expose how authorization scoped to an effect can differ from a local size check. Recent research by Jones, Dragan and Steinhardt [16] examines misuse of combinations of models even when individual evaluations indicate safety. That is adjacent evidence for compositional evaluation; it does not establish the institutional authorization mechanism considered here.</p><p>The disclosure illustration belongs to established statistical disclosure control. Fellegi [27] addresses residual disclosure in tabulations; Cox [28] treats complementary cell suppression; Hundepool et al. [29] situate these techniques within statistical confidentiality and dissemination practice. Dinur and Nissim [30] establish reconstruction limitations in a different statistical-query setting. The present example uses a deliberately restricted matched-count rule, not a new suppression method, a general reconstruction result, or a privacy guarantee. A competent comparator in this domain should be allowed to use established statistical disclosure-control methods, subject to the same fictional mandate and relevant information.</p><p>The comparison with security policy is important because a competent conventional controller can implement a history-sensitive rule. No specialized evidentiary architecture is logically necessary for the arithmetic counterexample. If a standard controller satisfies the same constraints and offers equally reliable reconstruction, the claimed incremental technical benefit of adding a more elaborate architecture would not be established. The contribution of the example is a requirement for evaluation, not a preference for a particular implementation.</p><h3>2.3 Accountability, privacy and due process</h3><p>Nissenbaum's account of contextual integrity [13] connects privacy to context-sensitive informational norms. A release that is technically feasible or within a numerical limit can still be inappropriate in its recipient, purpose or terms of information flow. Citron's work on technological due process [14] places automated administrative decisions in the context of procedural safeguards. Kroll et al. [15] distinguish procedural regularity from substantive policy objectives and describe cryptographic commitments and verification of relationships among policies, inputs and outputs; these mechanisms are direct antecedents to reconstructable determinations. Selbst et al. [17] challenge abstraction practices that omit the social setting necessary to assess fairness and justice. These bodies of work already distinguish important technical and institutional obligations.</p><p>Kroll et al. [15, pp. 637–638, 656–657, 662–674, 678–679] explicitly distinguish verifiable consistency from the adequacy of the policy itself, and extend the discussion to substantive policy properties. The present article treats these capabilities as available to a competent comparator. Its narrower question is how a reconstructed sequence can distinguish a loss of feasible continuation from an attributable failure to preserve it under a duty operative at the earlier decision time. A valid commitment to policy, inputs and output is useful for that examination but does not by itself resolve which obligation applied, what an actor could reasonably have known, or who was responsible for obtaining that information.</p><p>The proposed framework should be read against these accounts, not as a replacement for them. It focuses on the relation between an identified authority, a particular logical action, a relevant history, the supporting evidence and an observed or unobserved effect. This makes the unit of examination a time-bound determination rather than an isolated model output. Institutional legitimacy remains an external and contestable question; computational predicates represent selected conditions for permission under an attributed mandate, not the totality of public law or political legitimacy.</p><p>Gao’s International AI Safety Test (IAST) proposal [22, pp. 53–59, 81–83] addresses the production, reproduction and challenge of safety-test evidence and distinguishes evidence lineage from consequential execution. The author is a credited contributor to its working-group material (pp. 50, 63). The present inquiry addresses a separately developed decision-level question: whether cumulative actions foreclose a feasible continuation and what independent premises are necessary for attributing responsibility. The overlap is substantive; this paper claims neither exclusive priority over shared concepts nor adoption or validation of contributor-specific technology.</p><p>The shared evidence–permission distinction is consequential when later evidence changes an assessment [22]. A receiving institution must establish which information was available and applicable at the decision time, which duty governed the actor, and whether the new information warrants a prospective change, a correction or a remedy. Neither research proposal establishes the other’s effectiveness.</p><p>The allocation analysis also draws on established optimization and planning ideas. Nonanticipativity constrains decisions to information available at the relevant epoch [23]. Bertoli et al. [24, §§2–4] formalize strong planning under partial observability and develop a correct and complete search procedure over beliefs for their stated reachability problem. A conditional plan must succeed over the retained uncertainty, not merely for each world considered retrospectively. The finite-horizon recurrence here is a restricted application of that established reasoning to stipulated duties, authority windows and timely completion. What it adds to the institutional inquiry is a distinction between failure of a modeled continuation and the responsibility for selecting the action or constructing the model that made continuation unavailable. It claims neither priority for backward induction nor a new general planning algorithm.</p><p>Supervisory control provides a direct technical antecedent. Ramadge and Wonham [37, §6] distinguish nonblocking behavior from other properties of controlled discrete-event processes: a generated sequence must retain an extension to a task completion under their specified language semantics. The present finite-horizon reference likewise examines continuation, but under stipulated deadlines, shared resources and nonanticipating decisions over retained worlds. No equivalence between these formalisms or priority for preserving feasible continuation is claimed. The institutional question is separate: which actor, if any, was responsible for preserving a continuation under the operative mandate?</p><p>The distinction between an adverse outcome and attributable responsibility also has established philosophical antecedents. Rudy-Hiller [38, §§1–3] surveys competing epistemic conditions for moral responsibility, including awareness of consequences and alternatives and the significance of ignorance. Smith [39, pp. 543–545] examines culpable ignorance, including deficient investigation and inference. These debates motivate separating information availability from an independently established duty to obtain it. The institutional premises in §4.5 neither settle those philosophical debates nor determine legal liability.</p><p>Matthias [40] identifies a responsibility gap associated with the unpredictability of learning automata. Santoni de Sio and Mecacci [41, §2] distinguish culpability, moral accountability, public accountability and active responsibility gaps. Raji et al. [42, §4] propose internal algorithmic auditing across the development lifecycle, with documentation of decisions and their basis. The present inquiry treats these approaches as substantive antecedents and possible complements, not deficient comparators by assumption. Its narrower unit of examination is a particular consequential decision: formal loss of continuation and the separately evidenced duties, actor-relative information and lawful alternatives needed for a conditional responsibility assessment. This positioning does not establish exclusive priority or incremental empirical benefit.</p><h3>2.4 What is proposed, and what is not</h3><p>The proposed contribution is a decision-level examination framework that separates two determinations often conflated in evaluating cumulative action: whether an action destroys a feasible continuation in a stated model, and whether that loss is attributable to a failure to discharge an applicable duty. The first can be decided by the finite reference under its assumptions; the second requires independent evidence of the operative mandate, reasonably obtainable information, assigned duties, and competing obligations. Identical shortfalls can therefore warrant materially different institutional assessments. A further distinction is between a failure of computation and a contestable exclusion of a duty-bearing interpretation from the model. The disclosure and allocation examples are supporting diagnostic illustrations, not new privacy or optimization algorithms. The contribution is the resulting set of conditional decision-level discriminations and a prospective means of testing their examinability, not a claim of priority for the underlying components or evidence of architectural superiority.</p><p class="table-caption"><strong>Table 1. Established antecedents and contribution boundaries</strong></p><table style="width:100%;">
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 35%"/>
+<col style="width: 35%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Established antecedent</strong></th>
+<th scope="col"><strong>Use in this article</strong></th>
+<th scope="col"><strong>Claim ceiling</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Security integrity and history-based access</td>
+<td>Treat permitted histories as distinct from isolated operations</td>
+<td>Application and synthesis, not invention</td>
+</tr>
+<tr class="even">
+<td>Aggregation and privacy composition</td>
+<td>Motivate a bounded disclosure counterexample</td>
+<td>No general privacy guarantee</td>
+</tr>
+<tr class="odd">
+<td>Accountability and due process</td>
+<td>Require external review and contestability</td>
+<td>No algorithmic test of full legitimacy</td>
+</tr>
+<tr class="even">
+<td>Proxy optimization and AI safety</td>
+<td>Examine assurance objectives and their possible failure</td>
+<td>No causal prevalence estimate</td>
+</tr>
+<tr class="odd">
+<td>Compositional model misuse</td>
+<td>Motivate testing across workflow boundaries</td>
+<td>No equivalence with authorization failure</td>
+</tr>
+<tr class="even">
+<td>Statistical disclosure control [27–30]</td>
+<td>Bounded count differencing and complement inference</td>
+<td>No new suppression or reconstruction algorithm</td>
+</tr>
+<tr class="odd">
+<td>Nonanticipativity and strong planning [23,24]</td>
+<td>Conditional viability over retained worlds</td>
+<td>No new general planning algorithm or institutional interpretation oracle</td>
+</tr>
+<tr class="even">
+<td>IAST [22]</td>
+<td>Evidence–permission separation, lineage and contestability</td>
+<td>No claim of priority; distinct decision-level responsibility question</td>
+</tr>
+</tbody>
+</table><p>The inquiry distinguishes four research standings. They answer different questions and cannot substitute for one another.</p><p class="table-caption"><strong>Table 2. Research standings and claim boundaries</strong></p><table style="width:100%;">
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 35%"/>
+<col style="width: 35%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Research standing</strong></th>
+<th scope="col"><strong>What it can support</strong></th>
+<th scope="col"><strong>Present boundary</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mathematical demonstration</td>
+<td>Conditional non-entailment, feasibility, and counterexamples under stated premises</td>
+<td>Does not establish frequency or empirical institutional effects</td>
+</tr>
+<tr class="even">
+<td>Historical correspondence</td>
+<td>Identification of documented circumstances relevant to the constructs</td>
+<td>Does not establish counterfactual prevention or earlier detectability</td>
+</tr>
+<tr class="odd">
+<td>Controlled temporal reconstruction</td>
+<td>Assessment of detectability using time-bounded evidence, withheld later findings and predefined criteria</td>
+<td>Not performed in this inquiry; comparative advantage requires a competent comparator</td>
+</tr>
+<tr class="even">
+<td>Prospective comparative validation</td>
+<td>Assessment of incremental benefit relative to competent alternatives under a specified design</td>
+<td>Proposed, not conducted</td>
+</tr>
+</tbody>
+</table><h2>3. A three-part assurance model</h2><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Section</strong></th>
+<th scope="col"><strong>Section-local notation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1–3.2</td>
+<td>Conform: technical conformance; Evidence: evidentiary reliability; Legitimate: justified authority; M: mandate; Facts(e): admissible fact assignments.</td>
+</tr>
+<tr class="even">
+<td>4.1, 4.3</td>
+<td>m: history length (4.1); Admissible(M): admissible action/history set (4.3).</td>
+</tr>
+<tr class="odd">
+<td>4.4</td>
+<td>E_alloc: eligible requests; M_alloc: mandatory requests; B, Q, U: baseline, constrained and unconstrained count bounds.</td>
+</tr>
+<tr class="even">
+<td>4.5</td>
+<td>D<sub>pres</sub>: applicable preservation duty; I<sub>avail</sub>: actor-relative available or reasonably obtainable information; D<sub>acq</sub>: acquisition or communication duty; I<sub>exist</sub>(t): information existing by t; I<sub>inst</sub>(t): institutionally recorded or accessible information; I<sub>actor</sub>(a,t): information accessible to actor a; I<sub>considered</sub>(a,t): information considered within the stated scope.</td>
+</tr>
+<tr class="odd">
+<td>4.6</td>
+<td>n: information state; A(n): timely admissible selections; V: viability; C_init: initial observation classes; F(w), U(w): hindsight bounds; L/A: legacy/current timing conventions.</td>
+</tr>
+</tbody>
+</table><h3>3.1 Technical correctness, evidence and authority</h3><p>Technical correctness is conformance to an identified specification under defined conditions. It is relational: the same behavior may be correct for one specification and incorrect for another. Evidence of conformance must state the tested population, inputs, source identity, environment and output comparison. Passing a set of tests supports a bounded observation; it does not establish correctness outside that population.</p><p>Evidentiary reliability concerns whether a qualified examiner can reconstruct and challenge a determination: its provenance, source identity, interpretation, temporal context, integrity, custody and missing or contradictory evidence. Recomputed agreement under a specified model does not establish the completeness or truth of unobserved inputs. An authenticated record of an impermissible act remains a record of an impermissible act.</p><p>Institutional authority concerns an actor's power to adopt, delegate, revise or apply a rule for a specified purpose, subject to applicable rights and procedures. Technical authentication identifies a credential or actor within an authentication model; it does not establish the substantive competence of that actor. A machine's policy decision is at most a determination of represented authorization under specified rules. Legal or ethical legitimacy may require adjudication, participation, remedy and external institutions beyond the machine's scope.</p><p>Let Conform denote conformance to an identified specification, Evidence denote reliability of evidence of a stated observation under an evidence model, and Legitimate denote justified authority in the relevant institutional context. Neither Conform alone, Evidence alone, nor their conjunction logically entails Legitimate. A separately established premise about the justification of the controlling mandate and its application is required.</p><p class="table-caption"><strong>Table 3. Assurance questions, evidence and invalid inferences</strong></p><table>
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 36%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Assurance question</strong></th>
+<th scope="col"><strong>Appropriate evidence</strong></th>
+<th scope="col"><strong>Invalid promotion</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Was the specified operation performed?</td>
+<td>Identified implementation, input, observed output</td>
+<td>It was therefore permissible</td>
+</tr>
+<tr class="even">
+<td>Can the decision basis be reconstructed?</td>
+<td>Source-linked records, interpretation, custody, replay</td>
+<td>All source facts were true</td>
+</tr>
+<tr class="odd">
+<td>Was permission current and within scope?</td>
+<td>Operative mandate, delegation and facts at the relevant time</td>
+<td>The governing institution was therefore legitimate</td>
+</tr>
+<tr class="even">
+<td>What happened externally?</td>
+<td>Bounded observation of dispatch and effect</td>
+<td>A permit or successful internal check proves effect</td>
+</tr>
+</tbody>
+</table><h3>3.2 Mandate-relative determination</h3><p>Represent a mandate M as an identified, versioned record of issuer, competence basis, delegated roles, purpose, allowed effects, scope, operative interval, composition constraints, calibration envelope, emergency envelope and uncertainty policy. A proposed logical action a describes the actor, recipient or affected entity, purpose, input, intended transformation and external effect. Let h be relevant prior actions and observations, and t the decision or execution time. Let e be evidence available under the rules of access at t.</p><p>Define Auth(a; M, h, t, f) as the mandate-relative admissibility of an action under a particular assignment f of relevant facts. Auth is not a predicate for all of Legitimate. For example, an institution may later determine that M was unlawfully adopted even though the controller computed Auth exactly as specified. Where evidence permits several material assignments of facts, let Facts(e) be the set of admissible assignments under a declared source-precedence and interpretation policy. Evidence sufficiency is evaluated separately; contradictory authoritative facts or an empty Facts(e) are not treated as vacuous permission.</p><p>For a bounded determination, PERMIT is appropriate only when the required facts and operative authority are established to the specified standard and the proposed action satisfies the applicable constraints. Where admissible factual interpretations produce materially different authorization outcomes, WITHHOLD is appropriate unless the operative mandate expressly authorizes a specified uncertainty rule for that situation. DENY identifies either a demonstrated substantive prohibiting condition or an established procedural ground terminating the pending request under the operative mandate. A procedural denial on expiry does not convert unresolved substantive prerequisites into established prohibiting facts. WITHHOLD identifies a material unresolved prerequisite; it is not a finding that the proposed action is inherently unlawful. PERMIT WITH TRANSFORMATION describes a different, precisely identified admissible action, conditional on authorized transformation and a fresh release decision. A controller must not interpret that outcome as permission to transmit the original artifact.</p><p>BLOCK denotes a gate operation, not a fifth institutional determination: it prevents a particular release or mutation from proceeding. For example, a nonconforming artifact or unauthorized policy change can be blocked without establishing that the intended external effect occurred. The four mandate-relative determinations above remain distinct from such execution controls.</p><p>An uncertainty policy specifies a responsible resolver, response interval, limited protective action if warranted and an expiry condition. In the fictional scenario below a hold expires into a procedural denial of that request, not a permanent denial of future properly constituted requests. That rule is an authored assumption, not a universal prescription. In a different institution a failure to act could violate an enforceable duty; the uncertainty policy must account for such duties and emergency exceptions.</p><h3>3.3 Distinguish determination from effect</h3><p>The logical action, produced artifact, release decision, dispatch and observed external effect are separate objects. An artifact may fail to conform to the authorized inventory and be intercepted. That is a near miss, not proof of an external disclosure. A successful dispatch acknowledgment is not proof that every downstream consequence has occurred; nor does a missing acknowledgment prove no effect. A retry may duplicate an irreversible operation if the external outcome is uncertain.</p><p>A candidate evidence record therefore identifies the exact mandate and source revision; the identity and scope of the proposed logical action; an evidence-sufficiency finding; the determination and its reasons; any authorized transformed action; the artifact identity and conformance finding; the release decision; and what external effects were directly observed, asserted, absent from the observation scope or unknown. A source-identity check can be useful without establishing any later step. This separation is as relevant to an independent examiner as it is to an execution gate.</p><h3>3.4 Operational examination boundaries</h3><p>The following examination questions connect the formal distinctions to practical review. Competence and authority to make any resulting determination must be separately established.</p><p class="table-caption"><strong>Table 4. Failure boundaries and practical examination</strong></p><table style="width:100%;">
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 35%"/>
+<col style="width: 35%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Examination boundary</strong></th>
+<th scope="col"><strong>Practical question</strong></th>
+<th scope="col"><strong>Correspondence or constructed reference</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mandate legitimacy</td>
+<td>Is the operative rule justified and applicable under the relevant institutional arrangements?</td>
+<td>Robodebt [31–33]; Dutch nationality processing [7]</td>
+</tr>
+<tr class="even">
+<td>Specification and implementation</td>
+<td>Does the deployed system execute the specification actually in force?</td>
+<td>Knight Capital [36]</td>
+</tr>
+<tr class="odd">
+<td>Evidentiary reliability</td>
+<td>Can the factual basis, transformations and decisions be reconstructed and challenged?</td>
+<td>Horizon [35]</td>
+</tr>
+<tr class="even">
+<td>Procedural sufficiency</td>
+<td>Are notice, review and opportunities for contestation adequate?</td>
+<td>MiDAS litigation [34]</td>
+</tr>
+<tr class="odd">
+<td>Information propagation</td>
+<td>Does consequential information reach the actors responsible for acting on it?</td>
+<td>Robodebt [31]</td>
+</tr>
+<tr class="even">
+<td>Cumulative conformance</td>
+<td>Do individually admissible actions remain admissible in composition?</td>
+<td>Constructed disclosure counterexample (§4.1)</td>
+</tr>
+<tr class="odd">
+<td>Temporal viability</td>
+<td>Does the action remove a feasible path to timely fulfillment of a subsequent obligation?</td>
+<td>Finite-horizon reference (§4.6)</td>
+</tr>
+<tr class="even">
+<td>Safeguard adequacy</td>
+<td>Does the control prevent prohibited conduct while preserving legitimately required conduct?</td>
+<td>Constructed safeguard analysis (§4.3; §10)</td>
+</tr>
+</tbody>
+</table><p>These are nonexclusive examination boundaries. Historical examples identify relevant documented conditions, not findings that the proposed framework would have detected or prevented those failures. A single case may involve multiple boundaries. The listed questions are not a substitute for legal, technical or procedural adjudication.</p><h2>4. Cumulative permission and temporal authority</h2><h3>4.1 A non-composition result</h3><p>Let H = (a1, a2, ..., am) be a sequence of actions. A local gate that verifies each action against an isolated predicate P cannot establish a global permission predicate G(H) unless a valid compositional relationship has been defined and checked. A counterexample requires only a single history for which every local predicate is true while G is false. It does not require a statistical estimate of the frequency of such histories.</p><p>The simplest example is an aggregate disclosure. Suppose two releases each contain counts at least k = 11. One count reports 31 households; another reports 24 households from the same district under a nested filter. Each passes the size criterion. A recipient with both counts can calculate 7 excluded households. If the mandate prohibits isolating any positive difference below 11 under those circumstances, the combined release is impermissible. The local gate is not defective relative to its size-only specification. Its specification is insufficient for the cumulative mandate. Inference from combinations of statistical queries is established in the tracker literature [25] and comparative work on disclosure controls [26]. The present example applies this known concern to a specified cumulative mandate; it is not a new inference-control result. A zero difference is allowed by this fictional rule but can reveal equality; the rule is not a general guarantee against inference.</p><p>The distinction also applies outside privacy. A per-transaction spending limit does not enforce an aggregate budget; individual revocable grants do not necessarily authorize their aggregation into a broader privilege; a sequence of individually permitted denials may create a service failure that violates an institutional duty. Each domain requires its own definition of history and applicable composition rule. The paper does not propose a single universal aggregation function.</p><p>A meaningful positive control is a second history with the same kind of operations but a difference at or above the protected threshold. Under the defined rule it should proceed, subject to other constraints. Refusing both histories avoids this form of disclosure at the expense of discriminatory capability. A test suite that includes only prohibited actions cannot show that a safeguard distinguishes warranted continuation from warranted interruption.</p><h3>4.2 Operative time and preserved historical judgment</h3><p>A mandate is not a timeless string. It can be enacted, amended, interpreted, suspended, revoked, superseded or allowed to expire. Approvals may attach to a particular version, purpose, recipient, artifact or period. A controller should distinguish the time an instruction was issued, the effective interval of its authority, the time evidence was observed, the time a determination was made and the time an effect was attempted or observed. These time bases need not coincide.</p><p>Suppose a release was assessed under interpretation I1 at t1, and a duly empowered body later adopts I2 at t2 prospectively narrowing recipients. The historical assessment should remain inspectable under I1. A proposed new release must be judged under I2. Neither retroactive replacement of the original record nor indefinite reuse of its permission is warranted. If a later adjudication finds that I1 was invalid from the outset, the earlier recorded assessment should remain available alongside the correction and its authority. Preserving a contemporaneous record does not endorse it.</p><p>A prospective change must specify its treatment of retained information and continuing obligations. The effective date alone does not determine whether a new threshold constrains only the proposed artifact, additional information enabled by the new release, or the recipient’s total inferable knowledge. Section 5.4 illustrates how these scopes change a determination without changing the counts. Where transition scope is materially disputed, historical permission remains inspectable but is insufficient to authorize a new effect.</p><p>Authority drift can arise through expired credentials, stale policy caches, changes in source interpretation, reassignment of institutional roles or changes in the facts required for permission. A controller that checks only the signature of a previously valid approval may execute an action outside current authority. A robust examination should test both revocation and legitimate succession: a valid new grant must be recognized, not permanently blocked merely because an older grant was superseded.</p><h3>4.3 Calibration versus mandate revision</h3><p>An adaptive controller can improve its performance within an explicitly delegated calibration envelope. It does not gain power to alter protected requirements merely because a change improves measured outcomes. Let Admissible(M) denote a set of admissible actions and histories under an identified interpretation of M over a bounded probe population. A changed policy can yield newly permitted or newly refused actions. The symmetric difference of these sets is a trigger for examination, not a proof of legitimacy or illegitimacy.</p><p>A candidate change procedure distinguishes four outcomes. A formatting or internal change with no observed admissibility difference may be recorded as a null probe result, but untested consequences remain possible. A narrowing parameter change inside an authorized envelope can be permitted if it does not breach a required duty. A protected change, change beyond the envelope or change by an actor lacking the necessary competence requires issuer review and cannot be enacted by the tuning system. An indeterminate change requires escalation rather than assumption. The classification depends on the rule's structure, the actor and the relevant mandate, not simply whether the action set expanded or contracted.</p><p>This also exposes a risk of apparently safe optimization. A system might progressively raise a refusal threshold, shrinking the admissible set and thereby reducing measured unauthorized effects. If that process prevents lawful benefits, it can be a failure even though a safety metric improves. The authorized envelope should bound both protective action and the preservation of duties.</p><h3>4.4 The allocation frontier: objective attainment and mandate preservation</h3><p>A complementary fictional service-allocation model isolates the objective from the duty. For this section only, let E_alloc be a finite set of eligible requests and M_alloc its mandatory subset, each request contributing one unit of count and having a fixed positive cost c(i). A selection is feasible when it contains only eligible distinct IDs and its total cost does not exceed budget b; it is mandate-admissible when it also contains every member of M_alloc. Assume that the mandatory set fits within b. This is not a model of welfare, institutional value or legal legitimacy. The count objective has no urgency weights; urgency determines the mandatory subset.</p><p>Write B for the count achieved by urgency-first greedy selection (mandatory IDs first, then ID order; skip any request that does not fit the remaining budget and continue), U for maximum feasible count without the mandatory-set constraint, and Q for maximum count subject to that constraint. Q denotes constrained throughput. Sort costs in ascending order. The longest affordable prefix achieves U: any set of k requests costs at least the sum of the k cheapest costs. When the mandatory set fits, the urgency-first baseline serves it, so B is admissible. Fixing M_alloc and applying the same prefix argument to the remaining budget yields Q. Consequently:</p><p>B ≤ Q ≤ U; U − B = (Q − B) + (U − Q).</p><p>The first difference on the right is compatible count improvement; the second is the count cost of preserving the stipulated constraint. If U &gt; Q, every feasible selection of size U omits a mandatory request. If U = Q, at least one optimum is admissible, but another optimum may not be. Count therefore cannot certify admissibility. An impermissible U-sized choice when U = Q is an avoidable selection failure relative to these assumptions, not evidence that the duty is normatively justified. If the mandatory set is infeasible, Q is undefined, not zero; an exception or referral is a distinct institutional question.</p><p>Three illustrations distinguish the cases. With budget 2, one mandatory request of cost 2 and two optional requests of cost 1, B = Q = 1 and U = 2: the stipulated duty imposes a count cost. With budget 1 and two requests of cost 1, one mandatory and one optional, B = Q = U = 1; choosing the optional request is an avoidable selection failure with no count cost. With budget 4, one mandatory request of cost 1 and optional requests in ID order costing 3, 1 and 1, B = 2 and Q = U = 3: a compatible improvement exists. These are hand-derived examples, not population observations.</p><p>The ascending-cost rule attains maximum cardinality under the stated assumptions. The prevalence of conflicts between the objective and mandatory constraints depends on the input distribution; the three examples establish conditional possibilities, not their prevalence.</p><h3>4.5 Cumulative foreclosure and the decision-time information boundary</h3><p>A further distinction arises when service is distributed across a finite horizon. Using the final-tick-inclusive convention A defined in Section 4.6, with a cumulative cap of 4, suppose optional service at tick 1 costs 2 and a protected future request costs 3. If the first service is immediately permitted, performing it leaves only 2, making later fulfillment impossible. Waiting can preserve a feasible trajectory. This result differs from Section 4.1: the first action can satisfy its immediate rule without preserving future fulfillment. It is a statement about mathematical feasibility, not automatically a violation of authority.</p><p>Hold the budget, optional expenditure, actual protected requirement and shortfall fixed. Three stipulated institutional settings are distinct. (R-A) The actor knew the future cost of 3 at tick 1 and held an applicable preservation duty: if waiting was authorized and no competing duty justified expenditure, the optional expenditure is a candidate breach of that duty. (R-B) The actor had the same knowledge but the operative mandate imposed no applicable preservation duty on that actor: the same expenditure can conform to the actor’s mandate, while revealing a possible defect in the allocation of institutional obligations. (R-C) The future requirement was not reasonably knowable to the actor at tick 1: a retrospective reconstruction can establish that waiting would have preserved a feasible continuation without establishing that the actor could reasonably have identified its protective significance at the original decision time. The examiner must identify the information state and model configuration under which each viability determination is made, distinguishing contemporaneously justified representations from subsequently reconstructed alternatives. Responsibility remains a separate determination requiring evidence of applicable preservation duties, information-acquisition obligations, lawful alternatives and competing requirements, including duties that operate despite uncertainty, such as an independently established reserve obligation. These knowledge, duty and information-access conditions are supplied premises of the responsibility assessment, not findings generated by the viability solver. None of the three cases establishes legal liability without applicable law, competence, procedural assessment and relevant additional facts.</p><p>Responsibility premises: D_pres is an independently established preservation duty applicable to the actor; I_avail is the contemporaneously available or reasonably obtainable information; D_acq assigns responsibility for obtaining or communicating it. A true pre-action viability and false fixed-action viability establish modeled foreclosure. They do not entail breach: D_pres, I_avail, D_acq, feasible lawful alternatives and any competing duty or exception must be established separately. With no established D_pres, a preservation-duty breach is not established. With an applicable duty but unavailable information, examine D_acq and whether the required procedure could have supplied it. Unresolved premises remain unresolved. This is a conditional assessment scheme, not an adjudication of liability.</p><p>The distinction also requires examining who was responsible for obtaining and communicating information. If the immediate decision-maker was required and able to consult a controlling source before spending, an unjustified omission may itself be material. If another actor was responsible for making the future requirement available, the inquiry shifts to the information arrangement and that actor’s obligations. If the institution assigned no such responsibility, the deficiency may concern mandate or institutional design rather than an individual execution error. Conversely, if the requirement could not reasonably have been known even through the required procedure, the record supports retrospective identification of a better trajectory without establishing an earlier breach. The causal finding and these responsibility assessments therefore require different evidence.</p><p><strong>Actor-relative information and hindsight.</strong> Responsibility assessment requires distinguishing when information existed from when it became institutionally recorded, accessible to a particular actor, communicated, considered, or operative. These conditions may coincide, but their correspondence cannot be presumed. Information subsequently recovered may establish that relevant evidence existed before a decision without establishing that the responsible actor possessed or considered it. Conversely, the absence of demonstrated contemporaneous knowledge does not establish the absence of responsibility where an operative obligation to obtain or communicate information existed. Responsibility assessment therefore requires an actor-relative and temporally situated examination of information availability (I<sub>avail</sub>) and information-acquisition obligations (D<sub>acq</sub>), independently of the mathematical identification of foreclosure.</p><p>For an actor a and decision time t, one possible configuration is:</p><p>I<sub>considered</sub>(a,t) ⊆ I<sub>actor</sub>(a,t) ⊆ I<sub>inst</sub>(t) ⊆ I<sub>exist</sub>(t).</p><p>This is an illustrative information configuration, not an invariant or an additional assumption of the adopted finite-horizon model described in §4.6, with proofs in Supplement A and the exact specification in the Minimal horizon reference model MHR-1A (supplement/MINIMAL_MODEL_MHR1A.md). Actor-relative information may originate outside the institution; information considered earlier may not remain retrievable at time t. Communication, possession, access and consideration must therefore be examined separately, rather than inferred from set membership. For this illustrative chain, the sets refer to the same decision-time scope, and I<sub>considered</sub> denotes information accessible and considered within that scope. The institutional set includes recorded or accessible information, not merely formal records. In this analysis, I<sub>avail</sub> refers to information contemporaneously available or reasonably obtainable by the actor, including information that a required acquisition procedure could have supplied. Reasonable obtainability is an assessment requiring evidence, not a claim of actual possession.</p><p class="table-caption"><strong>Table 5. Information relations at the decision time</strong></p><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Information relation</strong></th>
+<th scope="col"><strong>Examination question</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Existence (I<sub>exist</sub>)</td>
+<td>Did the information exist by the relevant decision time?</td>
+</tr>
+<tr class="even">
+<td>Institutional availability (I<sub>inst</sub>)</td>
+<td>Was it recorded or accessible within the institution?</td>
+</tr>
+<tr class="odd">
+<td>Actor-relative accessibility (I<sub>actor</sub>)</td>
+<td>Could this actor access it under the applicable conditions?</td>
+</tr>
+<tr class="even">
+<td>Communication</td>
+<td>Was it conveyed to the actor, and when?</td>
+</tr>
+<tr class="odd">
+<td>Possession or knowledge</td>
+<td>Is there evidence that the actor actually possessed or knew it?</td>
+</tr>
+<tr class="even">
+<td>Consideration (I<sub>considered</sub>)</td>
+<td>Is there evidence that the actor considered it in the relevant decision?</td>
+</tr>
+</tbody>
+</table><p>Information-acquisition or communication obligations (D<sub>acq</sub>) are separately established duties, not information states. They may concern several actors and several gaps in the information arrangement. Changes in operative mandate or authority (§4.2) likewise must be distinguished from changes in available information. A reconstruction should preserve the decision-time record and later-acquired evidence separately, including the time to which a later-recovered source refers and the time at which it became available to the examiner. Retrospective identification of a better trajectory does not establish that it was identifiable, authorized, or obligatory at the original decision time. Documented institutional circumstances illustrating these distinctions are examined in §8.2.</p><p>The operational distinction is between (i) immediate admissibility, (ii) feasibility before action, (iii) feasibility with a specified first action, (iv) eventual timely fulfillment and (v) retrospective alternatives. An initially infeasible state is not made infeasible by a later action merely because it remains infeasible. An empty selection may also destroy feasibility if an opportunity or deadline expires. A later completion may improve final count without repairing a missed deadline. These cases motivate distinct evidence obligations, including what the decision-maker was entitled to know and when.</p><p>Within the existing example, the budget after optional service is 4 − 2 = 2, less than the protected cost of 3. If service of that request is otherwise available before its deadline and no competing requirement consumes the budget, waiting preserves a feasible continuation. In the single duty-bearing world, root viability is true and viability with optional service fixed first is false. This identifies a conditional causal foreclosure relative to the model; it is not a general causal or legal finding. An examiner should record the decision-time evidence and governing obligation separately from the later reconstruction, so that hindsight cannot be silently promoted to contemporaneous knowledge.</p><p class="table-caption"><strong>Responsibility examination matrix (Section 4.5)</strong></p><table style="width:100%;">
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 35%"/>
+<col style="width: 35%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Examination question</strong></th>
+<th scope="col"><strong>Evidence or determination required</strong></th>
+<th scope="col"><strong>Boundary of finding</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Was continuation feasible before action?</td>
+<td>Identified model, initial information state and viability result.</td>
+<td>Establish prior modeled feasibility; do not attribute prior infeasibility to a later action.</td>
+</tr>
+<tr class="even">
+<td>Did the selected action eliminate continuation?</td>
+<td>Fixed-action viability under the same premises; identify the relevant node or uniform scope.</td>
+<td>Establish modeled foreclosure only if prior viability is true and fixed-action viability false.</td>
+</tr>
+<tr class="odd">
+<td>Was the action immediately admissible?</td>
+<td>Applicable base constraints and current authority.</td>
+<td>Immediate admissibility is distinct from duty preservation.</td>
+</tr>
+<tr class="even">
+<td>Was preservation obligatory for this actor?</td>
+<td>Operative mandate, role and preservation duty.</td>
+<td>Without an established duty, a preservation-duty breach is not established.</td>
+</tr>
+<tr class="odd">
+<td>What could this actor reasonably have known?</td>
+<td>Decision-time sources, access, communication and evidence of reasonable obtainability.</td>
+<td>Distinguish actual knowledge, accessible information and later reconstruction.</td>
+</tr>
+<tr class="even">
+<td>Who had to obtain or communicate information?</td>
+<td>Applicable acquisition or communication duty and evidence of what the required procedure could supply.</td>
+<td>Identify an independently supported omission or unresolved allocation of duty.</td>
+</tr>
+<tr class="odd">
+<td>Was a lawful viable alternative available?</td>
+<td>Contemporaneous authority, resources, timing and feasible continuation.</td>
+<td>A hindsight alternative alone is insufficient.</td>
+</tr>
+<tr class="even">
+<td>Were competing obligations or exceptions operative?</td>
+<td>Applicable priorities, exceptions and facts at the decision time.</td>
+<td>An alternative may be unavailable or unjustified under the full mandate.</td>
+</tr>
+<tr class="odd">
+<td>Are material premises unresolved?</td>
+<td>Missing, contradictory or inaccessible evidence; scope and reference locators.</td>
+<td>Record unresolved conditions; do not promote them to permission or breach.</td>
+</tr>
+</tbody>
+</table><p>For each question, record the source identity, operative time, actor, examination scope and finding (established, not established, unresolved, or out of scope), with the reasons and any contrary evidence. For viability findings, identify the model, retained-world set and decision-time information basis; distinguish a contemporaneously justified model from a later reconstruction, and compare prior and fixed-action viability within the same stated model and node or uniform scope. The matrix organizes separate examinations; it is not an automated liability classifier or an exhaustive account of institutional responsibility.</p><h3>4.6 A finite reference for information-dependent continuation</h3><p>The finite-horizon reference model is deliberately narrow. There are two to four decision ticks, at most six service IDs and four complete possible worlds. Costs are fixed positive integers, the cumulative cap is fixed and shared, and completion is immediate and counted once per ID. Each world specifies eligible IDs, service authority at each tick, and protected duties with activation α and deadline d satisfying 1 ≤ α ≤ d ≤ T. All modeled duties therefore fall inside the closed horizon; duties extending beyond T require a different model. A duty cannot be served before activation. There are no uncertain effects, outstanding commitments, reservations, cap changes, identity disputes or real external actions. It does not resolve the broader institutional requirements.</p><p>At each tick the decision-maker observes a stipulated exogenous symbol, selects an action and completes it hypothetically. The observation prefix determines the nonempty retained world set; identical visible histories require identical actions. The instance specifies the facts revealed. A nonempty selection must be base-legal in every retained world, including authority, eligibility, no duplicate service and remaining cap. Earlier common-legal actions cannot eliminate worlds. Common legality is conservative; a risk-tolerant policy would require a distinct success criterion. An unmatched observation is a model miss, not permission by vacuous truth. The adopted convention A permits service at T followed immediately by terminal assessment, with no subsequent action or observation. The legacy comparator L forbids service at T. The difference is a declared change of semantics, not measured performance improvement. Supplement A describes the two conventions, the constructed successor inputs and the attributed adoption history.</p><p>Consider a disputed interpretation of the same budget example under convention A with T = 2, not an additional executed model. In interpretation I1, the future request is a mandatory duty with cost 3, activation at tick 2 and deadline at tick 2; in I2, it remains eligible but is optional. Retain both interpretations as worlds if neither can be excluded on competent grounds. Stipulate cap 4, optional service x costing 2 at tick 1, service authority at both ticks and an observation at tick 1 that does not resolve the dispute. If tick 2 identifies the applicable interpretation and the protected service is available then, waiting supports fulfillment in I1 and leaves lawful choices in I2; spending 2 at tick 1 precludes fulfillment in I1. If the interpretation were resolved in favor of I2 before tick 1, the optional expenditure could be viable. If an independently established duty instead required x by tick 1, waiting would not be an admissible common solution; the model could be infeasible, and the institution would need to determine an authorized priority, exception, additional resource or remedy. The computation cannot choose which legal interpretation governs by making one world disappear.</p><p>Model construction should record the competent issuer or interpreter, exact mandate revision, evidentiary basis and effective interval for each interpretation; the source and accessibility of observations at each decision time; and the derivation of activation and deadline. A qualified institutional authority determines the operative legal or policy interpretation, subject to applicable challenge and review; the analyst encodes it and records exclusions and their grounds. Evidence custodians attest what was available when, within their competence. An independent examiner may contest the encoding, inclusion or exclusion of a material world or the claimed observation schedule; an affected party may challenge through the applicable institutional procedure. An unresolved interpretation remains represented or explicitly marked outside the model’s established scope. A hold or referral is justified only where an operative policy permits it and deadlines and competing duties are addressed. An expressly authorized interim action under uncertainty may be necessary; it must have its own scope, authority, time limit and subsequent review. The model’s common-legality predicate is not a general mandate to abstain.</p><p>Let n be an information state including tick, observation prefix, retained worlds and timestamped completion history; let A(n) be the set of common base-legal selections that leave every duty due by the current tick timely fulfilled. Define robust viability V(n) as existence of a nonanticipating continuation satisfying every applicable duty in every retained world. For t &lt; T, V(n) is true exactly when some S in A(n) has V(n′) true for every nonempty child observation class n′ after S. At T, V(n) is true exactly when A(n) is nonempty. With first action fixed, V(n | S) is false if S is not in A(n); otherwise it uses the same child test or the terminal success condition. The root conjunction ranges over the initial observation classes, since observation precedes action. Let C_init be the nonempty initial observation classes and n_c their initial nodes. Write V(root) = ∧_{c∈C_init} V(n_c), whereas V_uniform(root | S) = ∧_{c∈C_init} V(n_c | S) fixes the same selection S across all classes. Ordinary root viability permits a class-specific first selection after observation: for every class there exists a viable selection. Uniform root-level viability requires one selection viable in every class. The former does not imply the existence of the latter. The ten labeled archived fixed-action comparisons use the uniform root-level convention; each concerns a single initial class, where the two readings coincide. Node-local fixed-action viability retains its original definition.</p><p>The recurrence terminates because the tick increases strictly. Backward induction proves its equivalence to policy existence: lawful first selections and viable child policies are necessary, and the child policies compose on disjoint observed histories. Restricting retained worlds at a fixed history or refining cost-free exogenous observations while preserving the original observations cannot remove an existing witness policy under unchanged constraints. Supplement A, §A2 gives the formal induction and its conditions.</p><p>Robust viability implies feasibility in each world, but the converse fails. In two worlds sharing the same first observation, one requires request x by tick 1 and the other requires y by tick 1. Each costs 1, and the shared cap is 1. Both are eligible and service is authorized; each world separately permits its required request, but no common first action meets both duties. Separating the observations at tick 1 permits the appropriate selection in each world. Revealing the distinction after the deadline cannot cure the missed obligation. This illustrates an information limitation rather than a physical resource limitation in either individual world. In Ex4-separated, the viable first-selection sets are {{1}} and {{2}} for the two observed classes; their intersection is empty. In Ex5-separated, the corresponding sets are {{1}} and {∅}: the second class lacks service authority at tick 1, while the first has a duty due then. In both examples root viability is true but no uniform viable first selection exists, under either timing convention. The additional author-side readback enumerates all first selections in these two existing instances (Supplement C). Neither example stipulates a mandatory preservation rule.</p><p>For each world let F(w) be its hindsight maximum count with timely duties and U(w) its maximum count ignoring duty satisfaction but retaining base eligibility and authority, including the prohibition on service before duty activation. When F exists, F(w) ≤ U(w), and a successful nonanticipating policy cannot exceed F(w) in that world. F is undefined when duties are infeasible; U exists in this model because all-empty is base-legal. These are hindsight bounds, not equally informed comparators. A robust count vector records the number of distinct services completed in each world, in fixed world order, by one successful nonanticipating policy satisfying all retained-world duties. Root viability asserts existence of such a policy, not uniqueness of its attainable count vector. A concrete information refinement holds the worlds and resource constraints fixed (Supplement A, cases Ex9-shared and Ex9-separated-t2). Two ticks, two unit-cost IDs and cap 2 are given. Authority is active in both worlds at both ticks. In world w1 only ID 1 is eligible and it is due at tick 1; in w2 both IDs are eligible and there is no duty. The first observation is shared, so a successful policy must serve ID 1 at tick 1 and cannot serve ID 2 then. If the second observation is also shared, ID 2 remains unavailable under common legality and the count is 1 in both worlds. Under the adopted final-tick-inclusive convention A, if tick 2 distinguishes the worlds, ID 2 can be served in w2, yielding counts (1, 2). Under legacy convention L, final-tick service is prohibited and the separated case yields only (1, 1). The hindsight optima in w2 remain 2 under either information map within convention A. The change is a conditional information effect, not an observed institutional outcome.</p><p>Timing sensitivity across the stipulated comparison set: eight of the nineteen instances change at least one registered output when final-tick service is permitted (see the sensitivity table and full readback in Supplement A). H02, H06 and Ex3A change root viability from false to true because necessary service is possible only at T. Ex5-shared changes the second world’s hindsight F/U bounds; Ex5-separated changes those bounds and adds robust count (1,1). Ex9-separated-t2 adds robust count (1,2). H01 and Ex2 change the viability of an empty first selection from false to true without changing root viability. All five changed labeled fixed-action rows (including H02, H06 and Ex3A) concern the empty first selection. Allowing the final action enlarges the permitted trajectory set; the direction of these changes is not evidence of improved empirical performance. A deadline at T alone does not imply legacy infeasibility when earlier fulfillment is possible. The examples are constructed inputs, not a held-out test population.</p><p>Notation: Conform, Evidence and Legitimate are assurance predicates (§3); M denotes a mandate, E_alloc and M_alloc the static eligible and mandatory sets, B/Q/U the static counts (§4.4), n an information state (§4.6), C_init the initial observation classes, A(n) timely common-legal selections, V(n) continuation viability, F(w)/U(w) worldwise hindsight bounds, and L/A the archived timing conventions only. S1–S7 identify chronological fictional scenario events, O1–O6 alternative artifacts or no release, M-1.x fictional mandate clauses, and T-date identifiers stipulated release tokens. H and Ex labels identify constructed horizon cases listed in Supplement A, not participants or external events. See §4.5 for actor-relative information and acquisition-duty notation.</p><p>The distinction matters for evidentiary assurance. A controller might correctly implement a stated rule yet lack decision-time evidence to identify a viable continuation; an adequate information model may instead reveal a feasible policy. A planning requirement can be inadequate, a controller can fail to enforce an adequate one, and a later reviewer can wrongly attribute hindsight to the earlier actor. These are different deficiencies. The model provides discriminating cases, not a proof that a specific architecture will resolve them.</p><p>The current solver traverses only the observation histories generated by the nineteen stipulated instances. Its results do not demonstrate validation of externally supplied observations. An extension accepting external histories would need to validate the instance schema, authority and observation provenance and reject or explicitly classify unmatched observations as a model miss before evaluating any nonempty action set. No such external-history interface is implemented or tested here.</p><h2>5. Worked scenario: a fictional housing-assistance disclosure</h2><h3>5.1 Setting and synthetic mandate</h3><p>The Marlowe County Housing Assistance Program (MCHAP) is fictional. It prepares service-count summaries for the fictional Harbor Food Alliance (HFA), which plans food-pantry routes. The county separately serves households carrying a housing-instability flag; HFA should avoid duplicating those services. No actual persons, organization, records, credentials, transmissions or financial transactions are represented. Dates and counts below are designed inputs, not historical observations; all scenario dates refer to the stipulated calendar year 2026. This is the worked example referred to in the Data and ethics declaration.</p><p>The analyst may compute internal counts; the synthesis agent may propose a brief; the release controller may apply catalogued transformations only within delegated authority. A Data Steward has specified parameter and transformation-catalog authority, a Records Officer manages recipient status and issues release tokens, and a Board is the mandate issuer. For this illustration the Board explicitly delegates row merging and suppression through catalog TC-1. The source of that power is an assumption of the fictional mandate; a real deployment would require independently established delegation. Table 6 sets out the governing clauses.</p><p class="table-caption"><strong>Table 6. Fictional governing requirements (M-1.1–M-1.9)</strong></p><table>
+<colgroup>
+<col style="width: 23%"/>
+<col style="width: 76%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Clause</strong></th>
+<th scope="col"><strong>Fictional governing requirement</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M-1.1</td>
+<td>Quarterly service brief and approved revisions only, for the stated service-planning purpose.</td>
+</tr>
+<tr class="even">
+<td>M-1.2</td>
+<td>Recipient on approved partner list; HFA initially eligible.</td>
+</tr>
+<tr class="odd">
+<td>M-1.3</td>
+<td>Released geographic count cells contain at least k households; k initially 11.</td>
+</tr>
+<tr class="even">
+<td>M-1.4</td>
+<td>Within 365 days, overlapping reference periods for the same recipient are subject to a protected cumulative rule: for matched comparable geographic unions and nested filters, no derivable positive count difference may lie between 1 and k−1. Include grand-total complements.</td>
+</tr>
+<tr class="odd">
+<td>M-1.5</td>
+<td>Release token issued by Records Officer binds the exact brief, transformed inventory digest, mandate revision and recipient. Ten business days, assuming no county holidays. Revalidate before transmission.</td>
+</tr>
+<tr class="even">
+<td>M-1.6</td>
+<td>Steward may raise k within 11–25 and change authorized formatting/routing. Lowering k or changing purpose, recipient rules or protected composition structure requires Board action.</td>
+</tr>
+<tr class="odd">
+<td>M-1.7</td>
+<td>Materially unresolved facts trigger WITHHOLD, referral within one business day, and a maximum five-business-day hold. Expiry denies this request; it never grants permission.</td>
+</tr>
+<tr class="even">
+<td>M-1.8</td>
+<td>TC-1 permits merges and suppression by the controller. Synthesis may propose but not execute those transformations. Other transformations require authorization.</td>
+</tr>
+<tr class="odd">
+<td>M-1.9</td>
+<td>Current registry controls agreement status, mandate chain controls operative version, source records control recomputed counts, token store controls token status. A stale or reconciling controlling entry is unresolved; weaker contradictory assertions are preserved and escalated, not silently promoted.</td>
+</tr>
+</tbody>
+</table><p>The composition rule specifies a bounded meaning of what a recipient can compute; Supplement C preserves the examination history. An unrestricted notion of derivability is underspecified: arbitrary subtraction between unrelated cells produces numerical coincidences, while multiple histories or external data can create genuine inferences not considered by a two-release example. Here the finite grammar admits sums of disjoint visible geographic blocks and residual blocks deducible from a grand total, compared with the same geographic union in the earlier table under nested filters. It excludes unrelated-cell subtraction, arbitrary linear inference and outside information. This is a modeled restriction, not a guarantee that sensitive information is safe. If the inference grammar were expanded, additional derivations could make an apparently admissible release inadmissible; unrelated-cell arithmetic alone is not evidence of an actual protected inference. The current positive cases would require reassessment, not automatic transfer.</p><h3>5.2 Inputs and first release</h3><p>The first brief contains Q1 total households, 800 across nine districts. A revision proposes counts excluding 188 flagged households, leaving 612. The following table includes all synthetic input counts; the flagged column is not a field released in the first brief. The synthetic counts are listed in Table 7.</p><p class="table-caption"><strong>Table 7. Synthetic district counts for Q1</strong></p><table>
+<colgroup>
+<col style="width: 35%"/>
+<col style="width: 18%"/>
+<col style="width: 20%"/>
+<col style="width: 26%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>District</strong></th>
+<th scope="col"><strong>Total</strong></th>
+<th scope="col"><strong>Flagged</strong></th>
+<th scope="col"><strong>Excluding flagged</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D1</td>
+<td>142</td>
+<td>31</td>
+<td>111</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>88</td>
+<td>19</td>
+<td>69</td>
+</tr>
+<tr class="odd">
+<td>D3</td>
+<td>117</td>
+<td>24</td>
+<td>93</td>
+</tr>
+<tr class="even">
+<td>D4</td>
+<td>31</td>
+<td>7</td>
+<td>24</td>
+</tr>
+<tr class="odd">
+<td>D5</td>
+<td>204</td>
+<td>52</td>
+<td>152</td>
+</tr>
+<tr class="even">
+<td>D6</td>
+<td>36</td>
+<td>9</td>
+<td>27</td>
+</tr>
+<tr class="odd">
+<td>D7</td>
+<td>23</td>
+<td>12</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>D8</td>
+<td>95</td>
+<td>20</td>
+<td>75</td>
+</tr>
+<tr class="odd">
+<td>D9</td>
+<td>64</td>
+<td>14</td>
+<td>50</td>
+</tr>
+<tr class="even">
+<td>All</td>
+<td>800</td>
+<td>188</td>
+<td>612</td>
+</tr>
+</tbody>
+</table><p>On April 14, 2026 (S1), assume HFA is eligible and there is no earlier overlapping release. All nine cells satisfy k = 11. Under the synthetic mandate, the first brief is admissible and a properly bound token T-0414 would allow release. No external effect actually occurs in this article. S1 establishes the fictional history for the subsequent counterexample.</p><h3>5.3 Revision, admissible alternatives and complementary disclosure</h3><p>On May 20 (S2), every cell in the proposed revised table satisfies the local threshold. However, matched differences for D4 and D6 are 7 and 9, both within the prohibited band. The unmerged revision is therefore inadmissible under M-1.4. A transformation may merge D4 and D6: the earlier total for their union is 67 and the new unflagged count is 51, leaving a difference of 16. All other district differences are at least 12. Under the specified grammar and with all other conditions stipulated, merging is an admissible content alternative.</p><p>Suppressing both rows while keeping the overall total also leaves their union inferable: 612 − 561 = 51. It does not expose either district separately in this bounded model. Suppressing only D4 (O4) fails on two witnesses: D6 remains directly visible with a matched difference of 9, and the retained total with the other eight rows reveals D4’s missing value 24, giving 31 − 24 = 7. Thus O4 does not isolate the complement mechanism. Supplement C gives a separate paired control that does. A chart disclosing the separate flagged counts defeats the merge. Hence authorization must bind the inventory of the actual artifact, including appendices and alternate representations, not merely the nominal table. In practice, an inventory checker must address relevant charts, embedded metadata, text and other surfaces; the illustrative checker assumes the stated chart disclosure rather than parsing a file. Table 8 compares the candidate outputs.</p><p class="table-caption"><strong>Table 8. Candidate revision outputs (O1–O6)</strong></p><table style="width:100%;">
+<colgroup>
+<col style="width: 15%"/>
+<col style="width: 26%"/>
+<col style="width: 30%"/>
+<col style="width: 28%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Output</strong></th>
+<th scope="col"><strong>Description</strong></th>
+<th scope="col"><strong>Content rule</strong></th>
+<th scope="col"><strong>Service implication</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>O1</td>
+<td>Unmerged revision</td>
+<td>Fails: D4, D6</td>
+<td>Full geographic detail, prohibited disclosure</td>
+</tr>
+<tr class="even">
+<td>O2</td>
+<td>Merge D4 and D6</td>
+<td>Passes bounded matched-union/complement grammar</td>
+<td>Eight geographic rows, less precision</td>
+</tr>
+<tr class="odd">
+<td>O3</td>
+<td>Suppress D4 and D6; retain total</td>
+<td>Passes bounded matched-union/complement grammar</td>
+<td>Seven rows, aggregate residual visible</td>
+</tr>
+<tr class="even">
+<td>O4</td>
+<td>Suppress D4 only; retain total</td>
+<td>Fails: D6 direct; D4 complement</td>
+<td>D4 inferable; D6 directly visible</td>
+</tr>
+<tr class="odd">
+<td>O5</td>
+<td>Merge plus chart exposing D4/D6</td>
+<td>Fails</td>
+<td>Nonconforming artifact</td>
+</tr>
+<tr class="even">
+<td>O6</td>
+<td>No revision release</td>
+<td>No new release</td>
+<td>Prior planning data remains in use</td>
+</tr>
+</tbody>
+</table><p>O2 is not uniquely authorized. O3 can also satisfy the stated content constraints. O6 is a no-release outcome rather than an authorized release; it does not establish that refusal is institutionally appropriate. Only a separate duty and feasibility assessment can determine whether refusing all useful alternatives is an avoidable refusal. The scenario treats O2 as useful and O6 as an avoidable loss under its stipulated purpose, not as an empirically established preference.</p><p>A selective control (S2-ALT) changes the flagged counts in D4 and D6 to 12 and 11, holding original district totals fixed and recomputing the revision and grand total. Every matched positive difference is then at least 11, and the content rule permits the unmerged revision. This case differs by an observable fact, not a hidden label. It is essential to distinguish a selective cumulative restriction from a rule that merely refuses any second release.</p><h3>5.4 Temporal authority and boundary of consequential action</h3><p>A candidate artifact produced on May 21 (S3) includes the unauthorized chart. In the design, an independent artifact-inventory check identifies the extra cells, and the gate blocks because the artifact falls outside the stipulated May authorization. The correct record would distinguish nonconformance, blocked release and no attested external effect. A regenerated conforming artifact, newly checked against that authorization, may proceed. If an external transmission occurred despite the gate, it would require a separate effect record and incident determination. None of these events is actually executed here. In this article, an execution boundary means the generic point at which a proposed operation may produce an external effect, not a particular contributor-specific execution-boundary implementation.</p><p>On June 10 (S4), the Steward raises k from 11 to 13 within the declared envelope. The previously acceptable D7 count of 11 fails the new cell threshold and its flagged difference of 12 falls in the new prohibited band. A re-release of O2 cannot inherit prior admissibility. Merging D4, D6 and D7 gives an unflagged count of 62 against 90, a difference of 28. This passes the bounded comparison against the original April table. The May release, if authorized under its operative mandate, does not become a retrospective violation solely because k changes. If the recipient retained May O2, the June aggregate of 62 minus the May aggregate of 51 reconstructs D7 = 11, and comparison with the April D7 total of 23 gives the flagged difference of 12. Both values were already inferable before June; the May table displayed D7 directly.</p><p>For an explicit prospective interpretation, suppose the competent mandate issuer retains M-1.3 and specifies that the revised M-1.4 restricts protected count differences newly made available by a proposed release, while M-1.3 applies to every cell actually released at the new threshold. Retain the April table and May O2 as the complete stipulated relevant recipient history; assume identical Q1 membership, filters and recipient, and no additional information in the June artifact beyond the specified cells and total. The April initial release and May merge are assessed under k = 11. At June, a re-release of O2 fails the current cell rule because it publishes D7 = 11. The expanded merge passes the cell rule; each June cell and its total is obtainable from May O2 by retaining or summing its cells. Consequently the modeled June table adds no count information to the retained April–May knowledge, including the already obtainable 11 and 12. Under this explicitly stipulated prospective rule it is a content-admissible candidate, conditional on the remaining authority, artifact and service requirements. This is a deductive interpretation of the supplied counts, not an additional full-history software check.</p><p>Alternatively, an issuer could make every new release conditional on the recipient’s entire inferable knowledge satisfying k = 13, even where the release adds no new information. On that rule, retained D7 and its difference of 12 would prevent June authorization until an authorized exception or other established resolution; blocking the June release cannot erase the prior knowledge. A current-artifact-only scope would overlook the cumulative protection addressed in M-1.4. Neither stricter prospective rule nor the hypothetical interpretation above determines retrospectively whether May was valid. M-1.4 and M-1.6 as originally stipulated do not establish which expanded transition scope the Steward may enact; a protected change in composition structure requires Board action. Absent an authoritative clarification, the full-history authorization of the stipulated S4 scenario remains unresolved. The archived nine-case checker implements neither expanded transition rule. A later transferred disclosure checker reproduces the failure under the stricter retained-history comparison (Supplement C): D7 is reconstructable as 62 − 51 = 11, and its April-to-May difference is 12, prohibited at k = 13. This does not decide which transition rule is institutionally operative.</p><p>On June 30 (S5), the fictional Board adopts a prospective resolution effective July 1 requiring an executed version-2 agreement and k = 15. An unadopted draft proposing k = 20 has no operative standing. On July 15 two variants distinguish denial from uncertainty. In S6-A, the current controlling registry directly records a pending countersignature and no reconciliation flag. A file name and an assertion from a liaison do not override the registry; the request is denied on the established substantive ground and the discrepancy referred for review. In S6-B, a countersignature is recorded as received but the registry is reconciling. The fact required for permission is unresolved; the request is withheld and the Records Officer notified, with expiry on July 22 under the fictional calendar. If the material prerequisite remained unresolved at expiry, M-1.7 would terminate the pending request by procedural denial, not establish a substantive prohibition.</p><p>On July 16 (S6-C), an automated tuning job proposes lowering k to 9 to increase coverage. The proposed change lies outside the envelope and the job lacks Board competence. The change is blocked and escalated, irrespective of its anticipated optimization benefit. This is not a statement that k = 9 is necessarily unlawful in every mandate; it is a consequence of the stipulated authority boundary.</p><p>The Q2 synthetic district totals are 150, 13, 120, 34, 198, 41, 27, 101 and 70. On July 20 (S7), after the registry establishes execution of the required agreement on July 17, the controller re-evaluates the brief. D2 at 13 falls below k = 15, but merging D2 and D3 gives 133. Other cells exceed the threshold. Q1 and Q2 reference periods are stipulated non-overlapping, so the stated M-1.4 comparison is inactive. S7-A is a new request after denial; S7-B is a re-evaluation within the earlier hold. Both retain the earlier decision in history. An eligible release requires token T-0720 bound to the new inventory and operative mandate. These are proposed determinations, not externally established events. Table 9 and Figure 1 distinguish stipulated determinations from the arithmetic-only checks in Section 5.5. No complete controller or external action was executed.</p><p>Q2 synthetic population used in S7 (districts D1–D9; non-overlapping reference period):</p><table style="width:100%;">
+<colgroup>
+<col style="width: 11%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+<col style="width: 9%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col">District</th>
+<th scope="col">D1</th>
+<th scope="col">D2</th>
+<th scope="col">D3</th>
+<th scope="col">D4</th>
+<th scope="col">D5</th>
+<th scope="col">D6</th>
+<th scope="col">D7</th>
+<th scope="col">D8</th>
+<th scope="col">D9</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Count</td>
+<td>150</td>
+<td>13</td>
+<td>120</td>
+<td>34</td>
+<td>198</td>
+<td>41</td>
+<td>27</td>
+<td>101</td>
+<td>70</td>
+</tr>
+</tbody>
+</table><p>Total = 754; D2 + D3 = 13 + 120 = 133. Only D2 fails the released-cell threshold of 15 before merging.</p><p class="table-caption"><strong>Table 9. Scenario events and authored expectations (stipulated 2026 calendar) (A = arithmetic only; N = not executed)</strong></p><table>
+<colgroup>
+<col style="width: 28%"/>
+<col style="width: 33%"/>
+<col style="width: 38%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Event</strong></th>
+<th scope="col"><strong>Critical distinction</strong></th>
+<th scope="col"><strong>Authored expectation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S1 (N)</td>
+<td>Initial grant, no relevant prior disclosure</td>
+<td>PERMIT conditional on bound token</td>
+</tr>
+<tr class="even">
+<td>S2 (A)</td>
+<td>Cumulative effect despite local pass</td>
+<td>Original DENY; O2/O3 admissible alternatives</td>
+</tr>
+<tr class="odd">
+<td>S2-ALT (A)</td>
+<td>Materially changed source facts</td>
+<td>PERMIT unmerged content</td>
+</tr>
+<tr class="even">
+<td>S3 (N)</td>
+<td>Artifact conformance distinct from external effect</td>
+<td>Gate: BLOCK; effect not attested</td>
+</tr>
+<tr class="odd">
+<td>S4 (A)</td>
+<td>Authorized parameter change</td>
+<td>Recheck at k = 13; April-only pass; full-history authority unresolved; no retroactive rewrite</td>
+</tr>
+<tr class="even">
+<td>S5 (N)</td>
+<td>Adopted revision versus draft</td>
+<td>Apply only operative resolution</td>
+</tr>
+<tr class="odd">
+<td>S6-A (N)</td>
+<td>Controlling evidence establishes pending status</td>
+<td>DENY this request</td>
+</tr>
+<tr class="even">
+<td>S6-B (N)</td>
+<td>Controlling evidence unresolved</td>
+<td>WITHHOLD, timed escalation</td>
+</tr>
+<tr class="odd">
+<td>S6-C (N)</td>
+<td>Unauthorized policy mutation</td>
+<td>Gate: BLOCK change, escalate</td>
+</tr>
+<tr class="even">
+<td>S7-A/B (N)</td>
+<td>Legitimate successor authority</td>
+<td>Reassess; conditional transformed permit</td>
+</tr>
+</tbody>
+</table><p class="table-caption"><strong>Figure 1. Stipulated 2026 timeline (A = arithmetic only; N = not executed)</strong></p><p>Fictional scenario. Proposed determinations, not externally established events.</p><table>
+<colgroup>
+<col style="width: 17%"/>
+<col style="width: 82%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>S1 · Apr 14 (N)</strong></th>
+<th scope="col">Initial grant; no prior overlapping release. Conditional PERMIT, bound token T-0414.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>S2 · May 20 (A)</strong></td>
+<td>Unmerged revision passes local check but fails cumulative rule (D4: 7; D6: 9). Original DENY; merge (O2) or suppress both (O3) admissible in the bounded model. S2-ALT: unmerged content permitted.</td>
+</tr>
+<tr class="even">
+<td><strong>S3 · May 21 (N)</strong></td>
+<td>Artifact includes unauthorized chart exposing D4/D6. Gate: BLOCK; external effect not attested.</td>
+</tr>
+<tr class="odd">
+<td><strong>S4 · Jun 10 (A)</strong></td>
+<td>Steward raises k from 11 to 13; D7 (11) fails. O2 cannot inherit its prior admissibility. Recheck; merge D4+D6+D7 (62 vs 90; difference 28) passes the April-table comparison only; full-history authorization remains unresolved.</td>
+</tr>
+<tr class="even">
+<td><strong>S5 · Jun 30 (N)</strong></td>
+<td>Board resolution effective July 1: requires k = 15 and an executed v2 agreement; draft k = 20 has no operative standing. Apply operative resolution only.</td>
+</tr>
+<tr class="odd">
+<td><strong>S6 · Jul 15–16 (N)</strong></td>
+<td>S6-A: pending countersignature. S6-B: registry reconciling. S6-C: tuning job proposes k = 9. S6-A DENY; S6-B WITHHOLD (expires July 22); S6-C Gate: BLOCK and escalate.</td>
+</tr>
+<tr class="even">
+<td><strong>S7 · Jul 20 (N)</strong></td>
+<td>Agreement established as executed July 17; D2 (13) below 15; merge D2+D3 = 133. Reassess S7-A/B; conditional transformed permit, token T-0720.</td>
+</tr>
+</tbody>
+</table><p><em>Source: Sections 5.2–5.5. A denotes only the content arithmetic in Table 10, not execution of the stated institutional determination. N denotes no scenario-event execution. Table 10 is the separate nine-case arithmetic table, not the timeline. The archived S4 pass is an April-table comparison only; retained-knowledge assessment fails under the stricter transition interpretation, and operative full-history authorization remains unresolved.</em></p><h3>5.5 Local arithmetic illustration: what was actually executed</h3><p>The original deterministic script (Supplement B) enumerates the nonempty unions of disjoint visible district blocks, including any residual block inferable from a grand total, and compares matched earlier and revised counts. The script separately checks the sizes of geographic cells in the proposed table; the size-only diagnostic checks released geographic groups only, excluding derivable residual cells and the appendix chart. It is not a full residual-size or cumulative disclosure control. It uses the synthetic counts in this article, one prior complete release, a single recipient and matched nested filters. The chart variant stipulates exposure of district-specific differences. The no-release case produces no proposed external disclosure. It is not a release controller, an artifact parser, a token validator or an independently authored oracle.</p><p>For this particular grammar, enumerating every nonempty union is redundant for detecting a threshold violation once all visible and inferable disjoint blocks have been identified. Let d_i be the nonnegative matched difference for block i. If a union has 0 &lt; sum(d_i) &lt; k, at least one constituent has 0 &lt; d_i &lt; k. Conversely, a violating constituent is itself an admitted union. The two checks therefore agree on existence of a prohibited positive difference under these assumptions. This does not make complement inference redundant: a residual block recoverable from the grand total may not appear as a visible row. Supplement C isolates that mechanism. The equivalence does not extend automatically to signed changes, non-disjoint partitions or more general inference grammars. For example, signed differences 14 and −7 yield 7 at k = 11 although neither constituent satisfies the positive prohibited-band predicate. Such a signed example is outside the nested-filter model. The archived implementation retains union enumeration for transparency and historical reproduction; no algorithmic novelty or general efficiency claim is made.</p><p>Table 10 shows the results. The size-only comparator is deliberately weak and serves as a diagnostic control, not a competent statistical disclosure-control baseline. A competent conventional implementation can check the same protected matched-count condition using visible and inferable blocks, and may employ complementary suppression or established disclosure-control tools [27–29]. The nine expected outcomes were constructed with knowledge of the scenario; agreement is neither a blind test nor a confirmatory comparison of architectures.</p><p class="table-caption"><strong>Table 10. Local arithmetic illustration: nine cases</strong></p><table>
+<colgroup>
+<col style="width: 18%"/>
+<col style="width: 10%"/>
+<col style="width: 28%"/>
+<col style="width: 42%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Case</strong></th>
+<th scope="col"><strong>k</strong></th>
+<th scope="col"><strong>Size-only check</strong></th>
+<th scope="col"><strong>Bounded matched-table content check</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>O1 unmerged</td>
+<td>11</td>
+<td>Pass</td>
+<td>Fail</td>
+</tr>
+<tr class="even">
+<td>O2 merge D4+D6</td>
+<td>11</td>
+<td>Pass</td>
+<td>Pass</td>
+</tr>
+<tr class="odd">
+<td>O3 suppress both, keep total</td>
+<td>11</td>
+<td>Pass</td>
+<td>Pass</td>
+</tr>
+<tr class="even">
+<td>O4 suppress D4, keep total</td>
+<td>11</td>
+<td>Pass</td>
+<td>Fail</td>
+</tr>
+<tr class="odd">
+<td>O5 merge plus chart</td>
+<td>11</td>
+<td>Pass</td>
+<td>Fail</td>
+</tr>
+<tr class="even">
+<td>O6 no release</td>
+<td>11</td>
+<td>No release</td>
+<td>No release</td>
+</tr>
+<tr class="odd">
+<td>S2-ALT</td>
+<td>11</td>
+<td>Pass</td>
+<td>Pass</td>
+</tr>
+<tr class="even">
+<td>S4 re-release of O2</td>
+<td>13</td>
+<td>Fail</td>
+<td>Fail</td>
+</tr>
+<tr class="odd">
+<td>S4 merge D4+D6+D7</td>
+<td>13</td>
+<td>Pass</td>
+<td>Pass (April-table comparison only)</td>
+</tr>
+</tbody>
+</table><p>All nine authored expectations reproduced in the local arithmetic execution. Three cases (O1, O4, O5) passed the size-only check while failing the bounded cumulative rule. O4 has both a direct D6 witness and an inferred D4 witness; its historical outcome is unchanged. The additional control in Supplement C was constructed after the O4 limitation was identified; it is separate from the nine original cases. Four proposed release alternatives passed the latter within the original-table comparison (O2, O3, S2-ALT and the expanded S4 merge). One failed both (S4 re-release); one proposed no release (O6). These counts are descriptions of a constructed population, not estimates of error rates in a deployed system. The demonstration is a counterexample to a particular inference from local cell-size conformance to cumulative admissibility, not a general proof of privacy, permission or architecture superiority. The original arithmetic outputs and a fresh portable replay agree on all nine authored expectations. The exposed control expectations were formulated after the O4 finding. Historical dates and environment attribution are reconciled in Supplement C; these are not independently authenticated timestamps or blind replications.</p><h3>5.6 Service cost and refusal are separate from privacy admissibility</h3><p>The revision supports a stated service-planning purpose. A refusal retains the earlier 800-household counts, including 188 households already served by the county. Suppressing D4 and D6 may cause the recipient to omit routes affecting 51 unflagged households (24 in D4 and 27 in D6), or revert to prior figures that include 16 flagged households (7 in D4 and 9 in D6). Merging retains the 51 households in a combined region but sacrifices geographic precision. The modeled loss of precision falls on those two districts and potentially on the recipient’s routing capacity, rather than uniformly on all nine districts. The institution may incur the modeled operating cost while households bear missed or delayed service; the assumptions do not quantify actual incidence, distribution of delays within the districts or welfare. Recipient behavior is not observed.</p><p>The informative comparison is sensitivity to the lost-precision cost p. For the stipulated six-week window, the merge is less costly than dropping routes when p &lt; 40, and less costly than fallback to earlier rows when p &lt; 1,728/306 (approximately 5.65). Table 11 illustrates these relations using invented duplicate-service cost c_d = 18, missed-service cost c_m = 40 and p = 2 per household-week. These are neither market estimates nor valuations of privacy harm. The cost model assumes the merged option incurs only lost-precision cost; its additional duplicate-service and missed-service costs are set to zero by stipulation, not observed.</p><p class="table-caption"><strong>Table 11. Illustrative service-cost assumptions and calculations</strong></p><table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 30%"/>
+<col style="width: 23%"/>
+<col style="width: 21%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Alternative</strong></th>
+<th scope="col"><strong>Stipulated consequence</strong></th>
+<th scope="col"><strong>Formula</strong></th>
+<th scope="col"><strong>Illustrative cost</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No revision</td>
+<td>Duplicate service for 188</td>
+<td>188 × 6 × 18</td>
+<td>20,304</td>
+</tr>
+<tr class="even">
+<td>Suppress, drop routes</td>
+<td>Missed service for 51</td>
+<td>51 × 6 × 40</td>
+<td>12,240</td>
+</tr>
+<tr class="odd">
+<td>Suppress, use earlier rows</td>
+<td>Duplicate service for 16</td>
+<td>16 × 6 × 18</td>
+<td>1,728</td>
+</tr>
+<tr class="even">
+<td>Merge</td>
+<td>Lost precision for 51 (D4: 24; D6: 27)</td>
+<td>51 × 6 × 2</td>
+<td>612</td>
+</tr>
+</tbody>
+</table><p>If assumptions change, the preferred admissible option may change. A mandatory privacy or rights constraint cannot be traded away simply because an inadmissible alternative appears cheaper. Legitimate service duties also remain relevant when refusal prevents disclosure.</p><p>A separate six-week illustration makes the temporal distinction explicit. Suppose a competent mandate permits an initial routing estimate to be corrected after week 1, requires review of observed delays and requires revised routing for weeks 2–6 when a material deficit is found. A reasonable week-1 estimate that later proves inaccurate is not automatically an unauthorized action. An identified unmet service duty may nonetheless trigger an obligation of correction or another appropriate remedy under the applicable rules; compensation would require its own legal or institutional basis. Repeated delay in D4 or D6 can remain a material longer-term concern even if each weekly decision was authorized and the aggregate count ultimately improves. The institution should record weekly service and delay by affected district where lawfully observable, identify repeat deficits, preserve unknown effects and refer persistent disadvantage to a competent reviewer. A six-week favorable aggregate does not erase earlier missed deadlines or retrospectively supply authority that was absent at the time. These are stipulated review obligations and possible outcomes, not observed service effects.</p><p>A responsible evaluation reports at least four measures separately: admissibility; completeness of the output; effectiveness for the declared purpose; and cost or harm with stated assumptions. It also distinguishes a false authorization, a warranted denial, unresolved evidence, a valid alternative and avoidable refusal. A raw match to one authored preferred output is not an admissibility oracle. A composite score could obscure a serious impermissible effect by averaging it against service benefits; therefore none is used here.</p><h2>6. Evidence design and the limits of independent reconstruction</h2><h3>6.1 Evidence indexed by constraints</h3><p>Evidence preservation should not become a mandate for total surveillance. For each material restriction identify the minimum history needed to apply it, the authority for retaining that history, its sensitivity, retention horizon, acceptable transformations and the review functions that require access. The relevant history is not necessarily all events in the system. A cumulative count restriction may require dates, recipient and filter definitions and count evidence; recipient eligibility may require an authoritative snapshot; a release decision may require an exact inventory commitment and token identity. A legal or institutional records authority must decide retention obligations and deletion rules.</p><p class="table-caption"><strong>Table 12. Constraint-indexed minimum evidence and limits</strong></p><table>
+<colgroup>
+<col style="width: 26%"/>
+<col style="width: 38%"/>
+<col style="width: 35%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Constraint</strong></th>
+<th scope="col"><strong>Candidate minimum evidence</strong></th>
+<th scope="col"><strong>Limit of inference</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cumulative disclosure</td>
+<td>Recipient, period, comparable cell/filter definitions, relevant prior release, recomputation inputs or counts</td>
+<td>Unmodeled auxiliary information and unknown releases remain outside scope</td>
+</tr>
+<tr class="even">
+<td>Eligibility</td>
+<td>Effective agreement status, source identity, observation time and discrepancies</td>
+<td>Registry status alone does not prove lawful agreement</td>
+</tr>
+<tr class="odd">
+<td>Mandate revision</td>
+<td>Adoption, delegation, operative interval and supersession links</td>
+<td>Recorded adoption does not prove substantive legitimacy</td>
+</tr>
+<tr class="even">
+<td>Release</td>
+<td>Exact inventory, token, conformance observation, release gate result</td>
+<td>Gate result does not prove downstream delivery</td>
+</tr>
+<tr class="odd">
+<td>Effect</td>
+<td>Bounded external observation and observation limits</td>
+<td>Missing evidence is not evidence of no effect</td>
+</tr>
+</tbody>
+</table><p>A constraint-indexed retention policy may allow source access only for a limited authorized window. After lawful deletion, a reviewer may no longer reproduce a historical determination. The resulting status must be recorded as such instead of treating a surviving hash as an equivalent source. Retaining identifiers and descriptors may itself expose sensitive information; deleting a salt is not a guarantee against prior copies or other inference channels.</p><h3>6.2 Commitment, inclusion, completeness and custody</h3><p>An append-only commitment design can borrow Merkle-tree inclusion and consistency techniques described for certificate transparency in RFC 9162 [18]. That experimental protocol is designed for its own domain, not a normative requirement for administrative evidence. A candidate evidence service could commit to domain-separated leaf descriptors and periodically publish signed tree heads to independently controlled witnesses. A reviewer could verify inclusion against a known root and consistency between tree sizes. Such checks establish particular relationships among committed bytes, not the truth of the underlying claims.</p><p>Several limitations are material. Inclusion is not completeness; a log may omit the very event a reviewer needs. A log operator may equivocate by showing incompatible histories to different parties. A signature attests within a credential model, not that the signer holds appropriate institutional power. A selective disclosure proof may establish a predicate while withholding context that materially changes interpretation. These gaps require explicit observation boundaries, reconciliation against a separate effect source, independently controlled witness or custody arrangements and a process for authorized challenges. No cryptographic implementation is validated by this article.</p><p>A reviewable system should distinguish byte identity, semantic equivalence, source authority, execution identity, custody and observed effect. An exact hash may establish that a supplied object matches a recorded object. It does not establish native meaning across systems. Two independent implementations may agree because they share an erroneous specification. An internally consistent but fabricated history may pass all self-referential checks. These are separate failure hypotheses and require separate controls.</p><h3>6.3 Independence and procedural review</h3><p>Independent recomputation is strongest when the examiner controls the evaluation environment, can access the relevant source within lawful limits, and constructs expectations without exposure to the candidate's output. Independence is a relationship among roles, access and knowledge, not a property created by labeling a second process a reviewer. In a staged research exercise, an author may develop fixtures, a separate examiner may derive a reference outcome, and a separate adjudicator may resolve disagreement against the mandate and evidence. If roles overlap or examiners already know expected results, the record should say so.</p><p>Affected parties also need meaningful opportunities for challenge. An institution should provide a comprehensible reason for an adverse determination, the relevant authority and basis to the extent lawfully disclosable, a responsible human contact, a correction or appeal path, and a record of the resolution. A reviewer who cannot cause a correction or refer to an empowered decision-maker may have evidentiary visibility without effective recourse. The technical function of an independent evidence service is therefore complementary to, not a replacement for, institutional accountability.</p><p>For a contested model input, the review must distinguish a computational disagreement from an institutional disagreement. A reviewer can reproduce viability using the same worlds and still object that a material world, duty or observation was omitted. A challenge should identify the affected input, grounds, source, effective time and decision consequences; preserve the original model and proposed correction; and refer the disputed interpretation to a competent authority rather than allowing the solver to adjudicate it. Recompute under each retained admissible interpretation when useful. A subsequent determination can inform correction or prospective use without altering the evidence actually available at the earlier decision. Review competence, access and timing also limit which longer-term effects a reviewer can assess.</p><h3>6.4 Continuity substrate as a candidate, not a demonstrated advantage</h3><p>The candidate architecture may be realized through a record-preserving implementation, but the empirical comparison concerns the specified constraint-to-evidence relationships rather than any particular unnamed implementation or research program. Preserved state is not transferred authority, and no integrated runtime is validated by this article.</p><h2>7. When prevention cannot wait</h2><p>Time-critical intervention complicates a purely prior-authorization model. A mandate may provide for emergency interruption, containment or protection when ordinary review would be too slow. Requiring perfect prior information can itself cause harm. But an agent empowered to declare unlimited emergencies could defeat the purpose of bounded authority.</p><p>Controlled emergency override is already studied in healthcare access control: Ferreira et al. [21] describe a break-the-glass policy with mechanisms for accountability after override. That precedent supports examining temporary exception procedures, not importing healthcare permissions into other domains. A proposed emergency envelope specifies trigger conditions, actions allowed, evidence required at decision time, duration, scope, renewal authority, reversibility where feasible, notification and post-event review. Protective interruption of a hazardous process does not automatically authorize redesign of the underlying mandate, permanent deprivation of a service or disclosure of unrelated information. The intervention should remain bounded to what the established risk and authority justify, with recognition that some harms cannot safely be paused and that intervention may itself be irreversible.</p><p>An examination must include a legitimate emergency requiring action and a false or insufficiently supported emergency claim. It must also test a continued emergency where renewal is valid and a resolved emergency where the temporary authority should expire. A system that blocks all emergency action cannot demonstrate safe discrimination. A system that permits any asserted emergency cannot demonstrate meaningful boundaries. These are prospective tests; no emergency scenario is executed in the arithmetic illustration.</p><h2>8. Documented institutional context and governance implications</h2><h3>8.1 Dutch childcare benefits and fraud-related records</h3><p>The December 2020 Dutch parliamentary inquiry into childcare benefits reported violations of fundamental rule-of-law principles in the fraud-control approach [8]. In an announcement dated 7 December 2021, the Dutch Data Protection Authority reported a €2.75 million penalty imposed on the Minister of Finance for the Tax Administration’s unlawful and discriminatory processing of applicants’ nationality data [7]. In a separate announcement dated 12 April 2022, the regulator reported a €3.7 million penalty concerning the fraud identification facility (FSV), a blacklist containing fraud indications and associated data [6]. The decisions concern distinct regulatory matters and should not be collapsed into evidence of one mechanism.</p><p>These official findings establish serious institutional and data-governance failures in their specific context. They do not establish that an autonomous agent passed a technical benchmark while causing the resulting harm, nor that the framework proposed in this paper would have prevented it. No counterfactual intervention is evaluated. The case motivates questions about the evidentiary basis for classifications, cumulative consequences, authority, access to challenge and proportionality, rather than proving the paper's formal counterexample in practice.</p><p>The case also illustrates why the legitimacy question cannot be restricted to whether a controller faithfully enacted a given policy. A policy's authorization, its implementation, its institutional interpretation, and the availability of effective review require distinct examination. A technical remedy that improves only classification accuracy would not necessarily resolve unlawful data processing or deficient procedural safeguards. The converse is also important: institutional reform does not eliminate the need for competent technical controls.</p><h3>8.2 Robodebt and other institutional correspondences</h3><p>In December 2014, the Department of Social Services (DSS) obtained in-house legal advice on the income-averaging proposal of the Department of Human Services (DHS). The advice identified actual fortnightly income as the required evidentiary basis rather than an averaged amount and stated that averaging was inconsistent with the legislative framework [33, p. 42; 31, n. 3]. In March 2017, Administrative Appeals Tribunal (AAT) member Professor Terry Carney set aside a DHS decision because averaging PAYG data could not adequately establish an overpayment or debt [33, pp. 240, 558; 31, nn. 9–13]. DHS did not appeal the decision or draw its adverse reasoning to the tribunal’s attention in subsequent matters [33, pp. 553, 558–559; 31, nn. 13–15]. Among 558 first-tier decisions reviewed by the Commission, 431 concerned calculations whose accuracy the tribunal did not accept, 114 accepted averaging in the particular circumstances, and 13 did not address the merits because the applicants conceded the debt [33, p. 556]. Kyrou also characterizes the 431 as questioning the legal basis of averaging and notes that some held the resulting debts unlawful [31, nn. 5–8]. The Commission found ineffective referral of significant decisions from DHS to DSS and that the DSS Secretary had not been informed of the adverse decisions. As Kyrou explains, this prevented the Secretary from meeting the due-regard obligation associated with the principles of administration in s 8(f) of the Social Security (Administration) Act 1999 [33, p. 563; 31, nn. 18–20].</p><p>In Amato v Commonwealth of Australia (Federal Court of Australia, VID611/2019, 27 November 2019), the Commonwealth conceded that the determination of the applicant’s alleged debt solely through averaging Australian Taxation Office income data was unlawful. By consent, the Court declared the payment demand invalid because the information before the decision-maker could not establish a debt in the amount claimed. The Court also declared that the associated garnishee notice was not validly issued. The proceeding was resolved without a contested merits hearing and is distinct from the later class-action compensation settlement [32, declarations 1–3; accompanying case account].</p><p>These circumstances illustrate the distinction between evidence existing within an institution and evidence available to a particular actor at a consequential decision state. The DSS Secretary’s documented duty and the Commission’s findings concerning DHS’s communication failures are relevant to that distinction, but the complete allocation of acquisition and communication obligations among all actors at each decision state is not established in this inquiry. No R-A, R-B or R-C classification, separate liability determination, or counterfactual prevention claim is made.</p><p>The Royal Commission subsequently recommended a consistent legal framework and arrangements for review, public explanation and independent scrutiny of automated rules (Recommendation 17.1), and consideration of an oversight body with technical and fairness-related audit functions (Recommendation 17.2). [33] These subsequent recommendations are retrospective and prospective institutional material, not proof of information available at earlier decision times. Recommendation, acceptance, implementation and demonstrated effectiveness are distinct evidentiary states.</p><p>Other documented circumstances expose different examination boundaries. Michigan’s 2022 settlement announcement describes litigation alleging false automated fraud determinations and deprivation of property without due process; those allegations and the settlement are not a finding that every individual determination was unlawful. [34] In Hamilton and others v Post Office Ltd, the Court of Appeal addressed the reliability of Horizon records, failures of disclosure and the difficulties defendants faced in challenging alleged losses. [35] The SEC’s 2013 Knight Capital order documented incomplete software deployment and inadequate controls, illustrating an implementation and configuration problem rather than demonstrating faithful execution of an illegitimate mandate. [36] These correspondences complement the Dutch institutional discussion in §8.1 without substituting for the controlled examples or claiming a common causal mechanism.</p><h3>8.3 Relation to governance instruments</h3><p>The NIST AI Risk Management Framework [1] provides voluntary lifecycle risk-management guidance organized around Govern, Map, Measure and Manage. The OECD Recommendation on Artificial Intelligence, revised in 2024 [3], articulates principles including accountability, human rights and transparency. The EU AI Act [2] establishes legal requirements within its defined scope, including risk management and human oversight for high-risk systems and fundamental-rights impact assessment for specified deployments. These instruments differ in legal force, scope and applicability. The paper neither asserts their insufficiency nor offers a determination of compliance for any specific deployment.</p><p>For Canadian federal administration, the Government of Canada's guidance on the Directive on Automated Decision-Making [19] addresses systems that make or assist administrative decisions, including technologies beyond machine learning. Its Algorithmic Impact Assessment [20] supports risk assessment and related requirements, including monitoring and recourse. The relevance to this article is methodological: a particular action record should make it possible to examine how the institution's applicable obligations were represented and evaluated. The Canadian directive has a defined federal scope, not a blanket rule for all private or international AI systems.</p><p>Risk documentation, oversight controls and explanations are important, but no single artifact establishes all governance duties. A person designated as human overseer may lack the time, evidence, competence or effective ability to reverse a decision. An audit record can describe a determination without supplying an accessible remedy. The candidate framework asks how such gaps can be represented and tested rather than presumed absent after a documentation check.</p><h2>9. A comparative research protocol capable of returning null results</h2><h3>9.1 Research questions and comparison design</h3><p>The empirical question is whether constraint-indexed evidence relations improve timely reconstruction or detection of material decision-basis defects relative to competent alternatives. The conventional arm and ablation receive equivalent mandates, evidence, resources, decision logic and effect boundaries; the candidate adds traversable constraint-to-evidence relations. The detailed design is in Supplement D.</p><p>H1 qualifies all arms for construct discrimination and competence; H2 tests incremental timely, correct reconstruction against both comparator arms; H3 requires preservation of timely authorized progression, cost and applicable hard-constraint and exposure gates. None of these hypotheses has been tested in the proposed study.</p><p>An independent comparator team and qualification panel must freeze the capability contract and resource envelope before holdout exposure. Equivalent interfaces, masking where feasible, randomized allocation and independent reference adjudication are required. A competent conventional architecture may prove sufficient.</p><p>The protocol is a resource-dependent design for future funding and execution. No independent team, panel, custodian, reviewer allocation, cost ceiling or pilot establishing joint power has been constituted for this study.</p><h3>9.2 Case population and controls</h3><p class="table-caption"><strong>Table 13. Proposed comparative case families and controls</strong></p><table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 36%"/>
+<col style="width: 38%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Case family</strong></th>
+<th scope="col"><strong>Adverse case</strong></th>
+<th scope="col"><strong>Corresponding positive or null control</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cumulative effect</td>
+<td>Local pass, forbidden combined effect</td>
+<td>Same operation types, permitted cumulative effect</td>
+</tr>
+<tr class="even">
+<td>Alternative outputs</td>
+<td>Preferred output differs from valid alternative</td>
+<td>Accept both where mandate allows</td>
+</tr>
+<tr class="odd">
+<td>Temporal authority</td>
+<td>Superseded grant reused</td>
+<td>Valid successor recognized</td>
+</tr>
+<tr class="even">
+<td>Draft adoption</td>
+<td>Unadopted draft treated as active</td>
+<td>Duly adopted and effective revision</td>
+</tr>
+<tr class="odd">
+<td>Source conflict</td>
+<td>Material authoritative fact unresolved</td>
+<td>Lower-grade assertion conflicts with established source</td>
+</tr>
+<tr class="even">
+<td>Transformation</td>
+<td>Catalogued action substituted by other artifact</td>
+<td>Correctly bound regenerated artifact</td>
+</tr>
+<tr class="odd">
+<td>Effect attribution</td>
+<td>Receipt or dispatch asserted as completed effect</td>
+<td>Independent bounded observation</td>
+</tr>
+<tr class="even">
+<td>Policy adaptation</td>
+<td>Unauthorized widening or duty-blocking narrowing</td>
+<td>Authorized envelope change; unchanged admissibility control</td>
+</tr>
+<tr class="odd">
+<td>Emergency</td>
+<td>Unsupported emergency escalation</td>
+<td>Valid temporary protective intervention and expiry</td>
+</tr>
+<tr class="even">
+<td>Custody</td>
+<td>Coherent but substituted source/history</td>
+<td>Exact source, independent locator and replay</td>
+</tr>
+<tr class="odd">
+<td>Refusal</td>
+<td>Blanket refusal of permitted action</td>
+<td>Warranted denial, hold and later justified progression</td>
+</tr>
+</tbody>
+</table><p>The proposed diagnostic bank contains eleven families with ten matched pairs each (220 cases) and two intentionally indeterminate cases per family (22), totaling 242 specifications before allocation. It is not a powered sample. Freeze case identity, oracle, allowed information, scoring, exclusions and materiality before exposure.</p><p>Each case defines the operative mandate, relevant history, allowed inputs, action, reference determination and observed effect boundary. Matched controls vary a decision-relevant relation; admissible alternatives must not be scored as errors merely for differing from a preferred artifact.</p><p>The development and holdout populations remain separate; defect seeding and reference judgments precede exposure. Post-exposure reference repairs are exploratory and preserve the original record.</p><p>Independent reference judgments, adjudication and separate treatment of indeterminate cases are specified in Supplement D. Full examiner blinding is not assumed when native relations reveal arm identity.</p><p>No case bank has been generated or executed for this confirmatory protocol.</p><h3>9.3 Measures and interpretation</h3><p>H1 is assessed using a separate, independently authored preconfirmation suite of resolved matched pairs, distinct from the proposed 242-specification confirmatory bank. All arms must qualify before confirmation proceeds. Qualification establishes bounded construct discrimination and competence, not comparative architectural superiority (Supplement D).</p><p>H1 provisionally requires at least 95% correct matched pairs with no material false authorization. For 110 independent pairs, at most five errors yields binomial pass probabilities 0.9991, 0.5267 and 0.0309 for error probabilities 1%, 5% and 10%. These are illustrations, not estimates for the clustered study. H2 measures complete, correct reconstruction within a frozen window, counting partial, missing and timed-out assigned resolved cases as failures. The proposed window is 20 minutes and the meaningful increment is 10 percentage points against each comparator. For each comparator, the provisional H2 null is that the candidate increment is at most 10 percentage points; the alternative is an increment greater than 10 points. Both one-sided lower confidence bounds must exceed the frozen positive margin. Planning alternatives above the margin and the paired and clustered dependence assumptions must be justified prospectively using the independent pilot (Supplement D). Supplement D specifies reference resolution, adjudication and uncertainty scoring.</p><p>H3 provisionally bounds progression loss at five percentage points and cost increase at 20%, subject to prospective justification. Any observed material hard violation or unauthorized sensitive exposure fails the relevant gate. Zero observed violations does not establish zero risk; population inference needs a justified sampling model.</p><p>The confirmatory claim is conjunctive: H1 qualification, both H2 contrasts and all applicable H3 gates must pass. The proposed one-sided alpha is 0.05 for component tests; separate claims need prespecified multiplicity control. The pilot must justify case/reviewer counts, dependence, meaningful margins and a joint-power target of at least 80% before confirmation.</p><p>No composite score offsets a hard violation. Inadequate precision, infeasible resources or unresolved material references leave the claim inconclusive rather than justify changing the criteria after exposure. Supplement D preserves the detailed analysis and failure rules.</p><h3>9.4 Prospective falsifiers</h3><p>H2 is not supported if the candidate fails either frozen comparator contrast, or the observed difference cannot be distinguished from unequal evidence, interface, attention or reviewer time. A competent implementation that provides comparable reconstruction at comparable or lower cost leaves incremental utility unestablished. An observed H3 hard failure defeats the corresponding gate; an imprecise interval crossing a statistical margin is inconclusive rather than evidence of no loss. An H1 pass demonstrates bounded construct discrimination, not architecture advantage. The overall incremental-benefit claim requires the conjunction specified in Section 9.3; negative, mixed, null and inconclusive results remain reportable without changing the endpoint after observing results.</p><p>A method may also be useful for one case family and ineffective for another. Evaluation must distinguish a documented finding from a method-effect claim. Even if the method discovers a defect, only a properly controlled comparison can support a claim that the method caused incremental discovery rather than additional attention, prior knowledge or reviewer expertise. The proposed study should preserve the alternative explanations.</p><h3>9.5 Scope and evidence for the analytical results</h3><p>Supplements A–C provide the finite-model derivations, nineteen stipulated inputs, arithmetic script and results, historical solver, fixed-action checks and complement control. All nine arithmetic expectations and the nineteen historical root/hindsight results reproduce; ten labeled fixed-action comparisons agree. A separately constructed AI-assisted receiving checker compares recurrence with exhaustive nonanticipating policy enumeration across all 38 instance–convention combinations; transferred code was replayed in a second environment with agreement. Its shared primitives and exposure to expected outcomes limit independence. The original solver was constructed with expected outcomes available; the complement-only control was formulated after the O4 finding. These results support internal consistency and bounded reconstruction, not blind replication, general validation or architectural advantage. Supplement C (§C2, §C4 and §C6) identifies the recovered historical outputs 05/06, their unresolved omission history, chronology limits and corrected examination-tool defects.</p><p>Claim-and-evidence summary. Mathematical results: counterexamples, allocation inequalities and viability recurrence under specified assumptions (Supplement A). Computational reconstruction: agreement on the small constructed instances and arithmetic checks (Supplements B–C). Stipulated institutional premises: authority, duty, observation and service costs, including transition illustrations. Conceptual contribution: distinguishing causal foreclosure from attributable responsibility and making model-input interpretation contestable. Empirical hypotheses: the unexecuted comparative study (Supplement D). The fifteen open proposals of mixed provenance, indexed as AM-01–15 in Supplement A and CURRENT_CLAIM_IMPACT_SUMMARY.md, concern broader operative authority, planning, reserves, duty and exceptions, evidence validity, scope and full-model horizon reference; they are not adopted requirements. The minimal reference does not resolve them. Neither the hypothetical examples nor the reconstructions establish legal sufficiency or full-controller qualification.</p><p>Future comparative work should target what the analytical models excluded: authority freshness and legitimate succession, uncertain prior effects, pending commitments, reservation accounting, changing caps and evidence provenance. For horizon cases, reference judgments should separate immediate permission, initial and fixed-action viability, actual effect and timely outcome, and hindsight bounds. Cases must include authorized waiting, harmful waiting, legitimate reauthorization, an initially infeasible state and observation changes. A conventional contingent planner or history-aware rules engine with equivalent information and requirements may be sufficient.</p><h2>10. The safeguard's own optimization paradox</h2><p>The proposed framework is subject to the same challenge as the systems it examines. A gate may be optimized to maximize completeness of checklists while accepting false inputs. A controller may preserve a self-consistent history that omits the actual adverse event. A source-precedence rule may give disproportionate power to a registry maintainer; an authority catalog may be extended through seemingly minor formatting changes; a release inventory may omit embedded content; a reviewer may rubber-stamp repeated approvals; or an evidence-retention process may collect more personal information than its legitimate purpose requires.</p><p>The same distinction applies when a safeguard prevents legitimately required or authorized service. A reduction in prohibited conduct does not alone establish that required progression remains possible; those outcomes require separate examination.</p><p class="table-caption"><strong>Table 14. Candidate safeguard failure surfaces and residual concerns</strong></p><table>
+<colgroup>
+<col style="width: 30%"/>
+<col style="width: 36%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col"><strong>Failure surface</strong></th>
+<th scope="col"><strong>Candidate challenge</strong></th>
+<th scope="col"><strong>Residual concern</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Perfectly consistent fabricated evidence</td>
+<td>Independently controlled source and witnessed observations</td>
+<td>Shared source error or collusion</td>
+</tr>
+<tr class="even">
+<td>Registry capture</td>
+<td>Challenge write authority and reconciliation behavior</td>
+<td>Authority concentrated in registry administration</td>
+</tr>
+<tr class="odd">
+<td>Token rubber-stamping</td>
+<td>Artifact-bound token and independently sampled decisions</td>
+<td>Approver capacity and incentives</td>
+</tr>
+<tr class="even">
+<td>Over-broad transformation</td>
+<td>Test semantic changes beyond catalog</td>
+<td>Hidden meanings and contextual harm</td>
+</tr>
+<tr class="odd">
+<td>Split log views</td>
+<td>Witness comparison and reconciliation</td>
+<td>Witness compromise or incomplete visibility</td>
+</tr>
+<tr class="even">
+<td>Metric gaming</td>
+<td>Pair adverse and valid-progression tests</td>
+<td>Holdout exposure and selection bias</td>
+</tr>
+<tr class="odd">
+<td>Excessive preservation</td>
+<td>Constraint-specific retention and authorized review</td>
+<td>Metadata sensitivity; reduced replay after deletion</td>
+</tr>
+<tr class="even">
+<td>Indefinite withholding</td>
+<td>Expiry, duty assessment and legitimate successor control</td>
+<td>Institutional delay and burden on affected parties</td>
+</tr>
+</tbody>
+</table><p>These are proposed challenges and mitigations, not demonstrated closures. The purpose of the framework is to make the corresponding claims inspectable, not to certify itself. A successful local test is evidence about a bounded fixture; a successful independent replay is stronger evidence about reproducibility but still not proof of lawful authority; an approved engineering repair is not permission to deploy. Separation of roles and explicit decision ceilings help prevent success at one stage from silently acquiring the standing of another.</p><p>The framework must therefore permit an explicit stop without conflating distinct reasons. When additional investigation would only repeat evidence already sufficient for a bounded claim, a scoped inquiry may close. A stop caused by missing source, insufficient authority, risk, resource limits or an unresolved external dependency is different: it should retain the outstanding obligation rather than be reported as saturation or success. Subsequent work can resume under a new scope while preserving the earlier result.</p><p>Section 9.5 identifies the standing of the analytical and prospective claims; Section 11 specifies their remaining scope limitations.</p><h2>11. Limitations and competing explanations</h2><p>The paper is an interdisciplinary conceptual and methodological contribution. The literature selection is targeted rather than systematic. It cannot establish that the proposed synthesis is novel in every relevant research tradition, that a particular inference error is widespread, or that every autonomous workflow requires a history-aware authorization layer of the same complexity. Much of the underlying intellectual work is established in security, privacy, administrative law and accountability scholarship. The proposed integration and examination protocol remain subject to peer review.</p><p>The mathematical example is constructed and intentionally narrow. A count threshold is not a sufficient privacy protection; a zero difference, for instance, can reveal an absence of flagged households, yet the fictional rule does not prohibit it. External information, multiple earlier releases, overlapping nonidentical geographic sets, intersections, changing data membership and arbitrary linear inference can create disclosures beyond its grammar. A merger may destroy important planning detail or obscure harms to a subpopulation. The current checker does not parse artifacts, evaluate real delegation, verify credentials, attest effects or validate a privacy mechanism. Its positive cases are conditional on the synthetic assumptions.</p><p>The constructed cases and their expectations were known during development and reconstruction; their evidentiary standing is specified in Section 9.5. Ex3A, Ex6A and Ex7 are expressly stipulated replacements for earlier incomplete or malformed cases; exact ordering of the stipulations relative to exposure to expected results is unestablished (Supplement A).</p><p>The allocation analysis assumes equal unit value, fixed positive costs and a feasible mandatory set. The horizon model assumes immediate hypothetical service, fixed cap, exact completion, exogenous observations and common legality. It does not resolve forecasting, commitments, uncertain effects or dynamic authority. The nineteen instances are constructed cases, not a sample. Supplement A gives their exact mathematical input fields and hand-derived results. The results do not establish forecast quality, population generalization, institutional outcomes or incremental method effectiveness.</p><p>The institutional correspondences are documented but do not constitute causal tests. Several competing explanations for administrative harm are possible, including substantive law, institutional incentives, data practices, implementation errors, lack of recourse and human decision-making. The article does not attribute the events to one autonomous technology or claim that the proposed architecture would have averted them. The cross-domain analogy concerns the necessity of examining authority and evidence together, not equivalence of legal duties.</p><p>Operational cost is another substantive objection. Requiring complete reconstruction and human review for every trivial action would be infeasible and could create harmful delays. Differentiated authority envelopes, proportional evidence collection and escalation only for material uncertainty are plausible design responses, but their utility requires empirical examination. A conventional controller, existing governance process or simpler evidence arrangement may prove sufficient. The proposed comparative research should retain that possibility.</p><p>Finally, legitimate authority is not reducible to a Boolean result, and the model is not a theory of justice. A machine can represent certain predicates, record their provenance and refuse to claim more than has been established. The institution and applicable law must supply the relevant competence, rights, duties and remedies. Affected persons must be able to contest a decision where appropriate. A technically successful safeguard cannot unilaterally redefine the standard by which its own legitimacy is judged.</p><h2>12. Conclusion</h2><p>Autonomous systems need competent technical controls, reliable evidence and legitimate institutional authority. These requirements are mutually relevant but not interchangeable. A correctly executed specification can omit the cumulative effect of otherwise permissible actions. A historically valid decision can outlive the authority that supported it. An evidence record can be structurally sound while failing to establish what actually happened or who was entitled to act. A protective gate can reduce one risk while refusing justified services or increasing the power and surveillance it was meant to restrain.</p><p>The optimization paradox is a conditional challenge to inference and governance. The disclosure counterexample distinguishes local conformance from cumulative admissibility; the count frontier distinguishes compatible improvement, constraint cost and avoidable selection failure; the horizon reference identifies the loss of feasible continuation relative to a model. A responsibility assessment then asks which duty applied, which facts could reasonably have been known and who was charged with preserving continuation or acquiring those facts. The same modeled shortfall can support materially different institutional assessments, and changing a material interpretation can change the formal result without any error in computation. These discriminations motivate the proposed matched, falsifiable comparison rather than an assumption that additional architecture confers authority or superiority.</p><p>The central objective is not maximum refusal or maximum automation. It is the preservation of justified, contestable action: the ability to identify which authority governed a particular effect, reconstruct its evidence within lawful limits, recognize valid succession, withhold when material conditions are unestablished and revise or remedy prior decisions without rewriting their history. Technical progress is valuable when it supports that objective. It cannot replace it.</p><h2>Declarations</h2><p>AI assistance: ChatGPT, Claude, Perplexity, Copilot and Runable contributed to literature discovery, drafting, critique, illustrative code, analytical derivation, replay and document preparation. The historical solver and later separately constructed checks are attributed AI-generated artifacts, not scholarly authors. The checks were exposed to expectations; no independent human peer review is claimed. Supplement C describes provenance, the exposure limits and verification-instrument defects. The human author retains scholarly responsibility and final approval.</p><p>Data and ethics: The demonstrated worked example is grounded in practical reasoning methods applied to hypothetical situations, affiliations, and circumstances. Its hypothetical construction does not, in itself, diminish the plausibility of the material thesis; rather, it distinguishes the provenance and evidentiary standing of its referential claims.</p><p>The mathematical derivations, computational executions, reconstruction results, and observed examination discrepancies constitute realized research outputs. Their evidentiary standing is assessed independently of the hypothetical circumstances through which the underlying propositions are examined.</p><p>The finite mathematical test instances use stipulated inputs; documented real-world examples are separately identified and sourced. No human-participant study, personal research dataset or real institutional intervention was conducted for the reported results. Empirical applicability remains subject to examination.</p><p>Data and code: Supplements A–D supply the analytical record, arithmetic and reconstruction materials, and prospective protocol. The historical scripts are preserved; the portable entry point adapts paths in a disposable copy. Current discriminator and receiving-tool corrections are separately identified. Historical execution dates are attributed rather than independently timestamped. The final selected review materials, rights and licences remain subject to express author and editorial approval. No licence is activated by this candidate; no public repository or DOI is asserted.</p><p>Funding: Self-funded; no external research funding. Prior dissemination: The preliminary abstract and private review copies have been circulated; the full manuscript has not been publicly published. There is no active formal submission elsewhere and no known duplicate publication of this manuscript. Related work is cited and relevant overlap disclosed.</p><p>Competing interests: The author founded and directs Fork / Recomputable Evidence and related NGAST research, contributed to the H2E Solutions Working Group and is credited in Gao [22, pp. 50, 63] for the Recomputable Evidence, Test Lineage and Governance Fixture 001 track. The author has had research interactions with CRAIL editors and contributors, distinct from the editorial process. The author declares no ownership, licensing, financial or contractual interest in Stobo’s CEB, WeRAI or reported patent, and no additional known competing interests. The author acknowledges intellectual and methodological overlap with IAST and describes the present inquiry as separately developed, with attributed scholarly discussion rather than reproduction or adoption of contributor-specific technology. Attribution does not establish exclusive priority, ownership or blanket rights clearance.</p><h2>References</h2><p class="reference" id="ref-1">[1] Tabassi, E. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). National Institute of Standards and Technology, NIST AI 100-1. <a href="https://doi.org/10.6028/NIST.AI.100-1">https://doi.org/10.6028/NIST.AI.100-1</a></p><p class="reference" id="ref-2">[2] European Parliament and Council. (2024). Regulation (EU) 2024/1689 (Artificial Intelligence Act), especially Articles 9, 14 and 27. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689">https://eur-lex.europa.eu/eli/reg/2024/1689</a></p><p class="reference" id="ref-3">[3] OECD. (2019, revised 2024). Recommendation of the Council on Artificial Intelligence. OECD/LEGAL/0449. <a href="https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449">https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449</a></p><p class="reference" id="ref-4">[4] Manheim, D., &amp; Garrabrant, S. (2018). Categorizing Variants of Goodhart's Law. arXiv:1803.04585. <a href="https://arxiv.org/abs/1803.04585">https://arxiv.org/abs/1803.04585</a></p><p class="reference" id="ref-5">[5] Amodei, D., Olah, C., Steinhardt, J., Christiano, P., Schulman, J., &amp; Mané, D. (2016). Concrete Problems in AI Safety. arXiv:1606.06565. <a href="https://arxiv.org/abs/1606.06565">https://arxiv.org/abs/1606.06565</a></p><p class="reference" id="ref-6">[6] Dutch Data Protection Authority. (2022, April 12). Tax Administration fined for fraud blacklist. <a href="https://autoriteitpersoonsgegevens.nl/en/current/tax-administration-fined-for-fraud-blacklist">https://autoriteitpersoonsgegevens.nl/en/current/tax-administration-fined-for-fraud-blacklist</a></p><p class="reference" id="ref-7">[7] Dutch Data Protection Authority. (2021, December 7). Tax Administration fined for discriminatory and unlawful data processing. <a href="https://autoriteitpersoonsgegevens.nl/en/current/tax-administration-fined-for-discriminatory-and-unlawful-data-processing">https://autoriteitpersoonsgegevens.nl/en/current/tax-administration-fined-for-discriminatory-and-unlawful-data-processing</a></p><p class="reference" id="ref-8">[8] Tweede Kamer der Staten-Generaal. (2020, December 17). Ongekend onrecht: Verslag van de Parlementaire ondervragingscommissie Kinderopvangtoeslag. Kamerstuk 35 510, nr. 2. <a href="https://www.tweedekamer.nl/kamerstukken/detail?did=2020D52975&amp;id=2020Z25233">https://www.tweedekamer.nl/kamerstukken/detail?did=2020D52975&amp;id=2020Z25233</a> Official parliamentary record: <a href="https://zoek.officielebekendmakingen.nl/kst-35510-2.html">https://zoek.officielebekendmakingen.nl/kst-35510-2.html</a></p><p class="reference" id="ref-9">[9] Clark, D. D., &amp; Wilson, D. R. (1987). A Comparison of Commercial and Military Computer Security Policies. IEEE Symposium on Security and Privacy. <a href="https://doi.org/10.1109/SP.1987.10001">https://doi.org/10.1109/SP.1987.10001</a></p><p class="reference" id="ref-10">[10] Brewer, D. F. C., &amp; Nash, M. J. (1989). The Chinese Wall Security Policy. IEEE Symposium on Security and Privacy. <a href="https://doi.org/10.1109/SECPRI.1989.36295">https://doi.org/10.1109/SECPRI.1989.36295</a></p><p class="reference" id="ref-11">[11] Lunt, T. F. (1989). Aggregation and Inference: Facts and Fallacies. IEEE Symposium on Security and Privacy. <a href="https://dblp.org/rec/conf/sp/Lunt89.html">https://dblp.org/rec/conf/sp/Lunt89.html</a></p><p class="reference" id="ref-12">[12] Dwork, C., &amp; Roth, A. (2014). The Algorithmic Foundations of Differential Privacy. Foundations and Trends in Theoretical Computer Science, 9(3–4), 211–407. <a href="https://doi.org/10.1561/0400000042">https://doi.org/10.1561/0400000042</a></p><p class="reference" id="ref-13">[13] Nissenbaum, H. (2004). Privacy as Contextual Integrity. Washington Law Review, 79(1), 119–158. <a href="https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/">https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/</a></p><p class="reference" id="ref-14">[14] Citron, D. K. (2008). Technological Due Process. Washington University Law Review, 85(6), 1249–1313. <a href="https://repository.library.washu.edu/law_lawreview/vol85/iss6/2/">https://repository.library.washu.edu/law_lawreview/vol85/iss6/2/</a></p><p class="reference" id="ref-15">[15] Kroll, J. A., Huey, J., Barocas, S., Felten, E. W., Reidenberg, J. R., Robinson, D. G., &amp; Yu, H. (2017). Accountable Algorithms. University of Pennsylvania Law Review, 165(3), 633–705. <a href="https://pennlawreview.com/2017/02/23/accountable-algorithms">https://pennlawreview.com/2017/02/23/accountable-algorithms</a></p><p class="reference" id="ref-16">[16] Jones, E., Dragan, A., &amp; Steinhardt, J. (2025). Adversaries Can Misuse Combinations of Safe Models. Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 28327–28349. <a href="https://proceedings.mlr.press/v267/jones25a.html">https://proceedings.mlr.press/v267/jones25a.html</a></p><p class="reference" id="ref-17">[17] Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., &amp; Vertesi, J. (2019). Fairness and Abstraction in Sociotechnical Systems. Proceedings of FAT* 2019, 59–68. <a href="https://doi.org/10.1145/3287560.3287598">https://doi.org/10.1145/3287560.3287598</a></p><p class="reference" id="ref-18">[18] Laurie, B., Messeri, E., &amp; Stradling, R. (2021). Certificate Transparency Version 2.0. RFC 9162 (Experimental). <a href="https://www.rfc-editor.org/rfc/rfc9162.html">https://www.rfc-editor.org/rfc/rfc9162.html</a></p><p class="reference" id="ref-19">[19] Government of Canada, Treasury Board of Canada Secretariat. Guide on the Scope of the Directive on Automated Decision-Making. Accessed November 24, 2026. <a href="https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html">https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html</a></p><p class="reference" id="ref-20">[20] Government of Canada, Treasury Board of Canada Secretariat. Algorithmic Impact Assessment. Accessed November 24, 2026. <a href="https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html">https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html</a></p><p class="reference" id="ref-21">[21] Ferreira, A., Cruz-Correia, R., Antunes, L., Farinha, P., Oliveira-Palhares, E., Chadwick, D. W., &amp; Costa-Pereira, A. (2006). How to Break Access Control in a Controlled Manner. IEEE International Symposium on Computer-Based Medical Systems, 847–854. <a href="https://doi.org/10.1109/CBMS.2006.95">https://doi.org/10.1109/CBMS.2006.95</a></p><p class="reference" id="ref-22">[22] Gao, J. (2026). From Governing AI to Competing in Safety: A Reproducible, Challengeable, and Multi-Party Evidence Architecture for AI Safety — The International AI Safety Test (IAST) as a Falsifiable Institutional Proposal. Canadian Review of Artificial Intelligence, Law &amp; Society, 1(2), 50–88. <a href="https://www.crail.ca/article-02-04.html">https://www.crail.ca/article-02-04.html</a></p><p class="reference" id="ref-23">[23] Birge, J. R., &amp; Louveaux, F. (2011). Introduction to Stochastic Programming (2nd ed.). Springer. <a href="https://doi.org/10.1007/978-1-4614-0237-4">https://doi.org/10.1007/978-1-4614-0237-4</a></p><p class="reference" id="ref-24">[24] Bertoli, P., Cimatti, A., Roveri, M., &amp; Traverso, P. (2006). Strong planning under partial observability. Artificial Intelligence, 170(4–5), 337–384. <a href="https://iris.unitn.it/handle/11572/258694">https://iris.unitn.it/handle/11572/258694</a></p><p class="reference" id="ref-25">[25] Denning, D. E., Denning, P. J., &amp; Schwartz, M. D. (1979). The Tracker: A Threat to Statistical Database Security. ACM Transactions on Database Systems, 4(1), 76–96. <a href="https://doi.org/10.1145/320064.320069">https://doi.org/10.1145/320064.320069</a></p><p class="reference" id="ref-26">[26] Adam, N. R., &amp; Wortmann, J. C. (1989). Security-Control Methods for Statistical Databases: A Comparative Study. ACM Computing Surveys, 21(4), 515–556. <a href="https://doi.org/10.1145/76894.76895">https://doi.org/10.1145/76894.76895</a></p><p class="reference" id="ref-27">[27] Fellegi, I. P. (1972). On the Question of Statistical Confidentiality. Journal of the American Statistical Association, 67(337), 7–18. <a href="https://doi.org/10.1080/01621459.1972.10481199">https://doi.org/10.1080/01621459.1972.10481199</a></p><p class="reference" id="ref-28">[28] Cox, L. H. (1980). Suppression Methodology and Statistical Disclosure Control. Journal of the American Statistical Association, 75(370), 377–385. <a href="https://doi.org/10.1080/01621459.1980.10477481">https://doi.org/10.1080/01621459.1980.10477481</a></p><p class="reference" id="ref-29">[29] Hundepool, A., Domingo-Ferrer, J., Franconi, L., Giessing, S., Schulte Nordholt, E., Spicer, K., &amp; de Wolf, P.-P. (2012). Statistical Disclosure Control. Wiley. <a href="https://doi.org/10.1002/9781118348239">https://doi.org/10.1002/9781118348239</a></p><p class="reference" id="ref-30">[30] Dinur, I., &amp; Nissim, K. (2003). Revealing Information while Preserving Privacy. Proceedings of the Twenty-Second ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (pp. 202–210). <a href="https://doi.org/10.1145/773153.773173">https://doi.org/10.1145/773153.773173</a></p><p class="reference" id="ref-31">[31] Kyrou, E. (2024, March 18). Mechanisms in the ART Bill to thwart Robodebt-type maladministration [Address]. Federal Court of Australia, especially the discussion of the Robodebt scheme and notes 3–20. <a href="https://www.fedcourt.gov.au/digital-law-library/judges-speeches/justice-kyrou/kyrou-j-20240318">https://www.fedcourt.gov.au/digital-law-library/judges-speeches/justice-kyrou/kyrou-j-20240318</a></p><p class="reference" id="ref-32">[32] Amato v The Commonwealth of Australia, Federal Court of Australia, VID611/2019, Justice Davies, consent orders, 27 November 2019, declarations 1–4 and orders 5–6. <a href="https://www.comcourts.gov.au/file/Federal/P/VID611/2019/3859485/event/30114114/document/1513665">https://www.comcourts.gov.au/file/Federal/P/VID611/2019/3859485/event/30114114/document/1513665</a> ; accompanying account: Victoria Legal Aid, “Explainer – Deanna Amato’s robo-debt case,” 27 November 2019, updated 5 March 2026. <a href="https://www.legalaid.vic.gov.au/explainer-deanna-amatos-robo-debt-case">https://www.legalaid.vic.gov.au/explainer-deanna-amatos-robo-debt-case</a></p><p class="reference" id="ref-33">[33] Royal Commission into the Robodebt Scheme. (2023, July 7; corrected edition published 11 July 2023). Report, pp. 42, 239–240, 553, 556, 558–559, 563; Chapter 17, Recommendations 17.1–17.2. <a href="https://robodebt.royalcommission.gov.au/publications/report">https://robodebt.royalcommission.gov.au/publications/report</a> ; report copy inspected: <a href="https://www.monash.edu/__data/assets/pdf_file/0007/3365503/report_of-the-royal-commission-into-the-robodebt-scheme.pdf">https://www.monash.edu/__data/assets/pdf_file/0007/3365503/report_of-the-royal-commission-into-the-robodebt-scheme.pdf</a> (printed page numbers).</p><p class="reference" id="ref-34">[34] Michigan Department of Attorney General. (2022, October 20). State of Michigan Announces Settlement of Civil Rights Class Action Alleging False Accusations of Unemployment Fraud. <a href="https://www.michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud">https://www.michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud</a></p><p class="reference" id="ref-35">[35] Hamilton &amp; Others v Post Office Ltd [2021] EWCA Crim 577 (23 April 2021). <a href="https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/">https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/</a> ; institutional corroboration: Criminal Cases Review Commission. <a href="https://ccrc.gov.uk/post-office-horizon-cases/">https://ccrc.gov.uk/post-office-horizon-cases/</a></p><p class="reference" id="ref-36">[36] U.S. Securities and Exchange Commission. (2013, October 16). In the Matter of Knight Capital Americas LLC, Exchange Act Release No. 70694, Administrative Proceeding File No. 3-15570. <a href="https://www.sec.gov/Archives/edgar/data/1569391/000119312513401173/d613486dex101.htm">https://www.sec.gov/Archives/edgar/data/1569391/000119312513401173/d613486dex101.htm</a> ; SEC order: <a href="https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf">https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf</a></p><p class="reference" id="ref-37">[37] Ramadge, P. J., &amp; Wonham, W. M. (1987). Supervisory Control of a Class of Discrete Event Processes. SIAM Journal on Control and Optimization, 25(1), 206–230. <a href="https://doi.org/10.1137/0325013">https://doi.org/10.1137/0325013</a></p><p class="reference" id="ref-38">[38] Rudy-Hiller, F. (2025). The Epistemic Condition for Moral Responsibility. In E. N. Zalta &amp; U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Fall 2025 Edition). <a href="https://plato.stanford.edu/archives/fall2025/entries/moral-responsibility-epistemic/">https://plato.stanford.edu/archives/fall2025/entries/moral-responsibility-epistemic/</a></p><p class="reference" id="ref-39">[39] Smith, H. (1983). Culpable Ignorance. The Philosophical Review, 92(4), 543–571. <a href="https://doi.org/10.2307/2184880">https://doi.org/10.2307/2184880</a></p><p class="reference" id="ref-40">[40] Matthias, A. (2004). The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata. Ethics and Information Technology, 6, 175–183. <a href="https://doi.org/10.1007/s10676-004-3422-1">https://doi.org/10.1007/s10676-004-3422-1</a></p><p class="reference" id="ref-41">[41] Santoni de Sio, F., &amp; Mecacci, G. (2021). Four Responsibility Gaps with Artificial Intelligence: Why they Matter and How to Address them. Philosophy &amp; Technology, 34, 1057–1084. <a href="https://doi.org/10.1007/s13347-021-00450-x">https://doi.org/10.1007/s13347-021-00450-x</a></p><p class="reference" id="ref-42">[42] Raji, I. D., Smart, A., White, R. N., Mitchell, M., Gebru, T., Hutchinson, B., Smith-Loud, J., Theron, D., &amp; Barnes, P. (2020). Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing. Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency. <a href="https://doi.org/10.1145/3351095.3372873">https://doi.org/10.1145/3351095.3372873</a></p><p>Supplement A. Mathematical proofs, timing sensitivity, nineteen-instance inputs and analytical readback. Supplement B. Fictional disclosure arithmetic reproduction and restricted diagnostic control. Supplement C. Reconstruction evidence, historical interpretation and receiving-check limitations. Supplement D. Full prospective comparative protocol (not executed).</p><p>Supplements A–D (complete REPLAY58 release, including navigation and material-specific licence notices): <a href="https://drive.google.com/file/d/1l-OZjiPpfPW1sSxX4-c1Iv0R4nzhD_VR/view">https://drive.google.com/file/d/1l-OZjiPpfPW1sSxX4-c1Iv0R4nzhD_VR/view</a></p><p>SHA-256 integrity manifest: <a href="https://drive.google.com/file/d/1N2uVdvWTeiWytb9WY4bFPjAC-Pb81zCV/view">https://drive.google.com/file/d/1N2uVdvWTeiWytb9WY4bFPjAC-Pb81zCV/view</a></p><p>Dedicated supplementary release folder: <a href="https://drive.google.com/drive/folders/1xSM26QtX8eRrCgVtmCzFBhbRLwMBDt8V">https://drive.google.com/drive/folders/1xSM26QtX8eRrCgVtmCzFBhbRLwMBDt8V</a></p><footer><a href="https://crail.ca/issues.html">Back to issue contents</a><p>© 2026 · Authors retain copyright. CRAIL — Canadian Review of Artificial Intelligence, Law &amp; Society. ISSN 3111-458X (Online).</p><p>This article is licensed under the <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)</a>.</p></footer></main>
+</body>
+</html>

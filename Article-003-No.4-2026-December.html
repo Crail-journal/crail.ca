@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI | CRAIL</title>
+<link href="https://crail.ca/Article-003-No.4-2026-December.html" rel="canonical"/>
+<meta content="The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI" name="citation_title"/>
+<meta content="Dave Block" name="citation_author"/>
+<meta content="Canadian Review of Artificial Intelligence, Law &amp; Society" name="citation_journal_title"/>
+<meta content="3111-458X" name="citation_issn"/>
+<meta content="1" name="citation_volume"/>
+<meta content="4" name="citation_issue"/>
+<meta content="2026/12" name="citation_publication_date"/>
+<meta content="en" name="citation_language"/>
+<meta content="At a major international legal technology conference that I attended in 2026, a legal AI vendor's engineer asked a room of lawyers, legal engineers, and industry staff how many of them trusted their legal AI output. No hand went up." name="description"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI","author":[{"@type":"Person","name":"Dave Block"}],"datePublished":"2026-12","isPartOf":{"@type":"PublicationIssue","issueNumber":"4","isPartOf":{"@type":"PublicationVolume","volumeNumber":"1","isPartOf":{"@type":"Periodical","name":"Canadian Review of Artificial Intelligence, Law & Society","issn":"3111-458X"}}},"inLanguage":"en"}
+</script>
+<script async="" data-goatcounter="https://crail.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f6;color:#202733;font:17px/1.65 Georgia,serif}
+header{background:#071b35;color:white;text-align:center;padding:25px 16px;border-bottom:4px solid #b9983e}
+header a{color:white;text-decoration:none;font-size:38px;font-weight:bold}
+header p{margin:0}
+header small{color:#e1c985}
+main{max-width:960px;margin:24px auto;background:white;padding:clamp(20px,5vw,56px)}
+nav,.meta,.author,footer{font-family:Arial,sans-serif;font-size:15px}
+a{color:#174f8a;overflow-wrap:anywhere}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.2;color:#071b35;margin-top:0.5em}
+h2{font-size:23px;color:#071b35;margin-top:1.6em}
+h3{font-size:19px;color:#071b35;margin-top:1.4em}
+.author{margin:14px 0}
+.meta{color:#48566b}
+.abstract-box{background:#faf9f5;border-left:4px solid #b9983e;padding:12px 20px;margin:1.5em 0}
+footer{border-top:1px solid #d9dee7;margin-top:30px;padding-top:18px}
+a:focus-visible{outline:3px solid #b9983e;outline-offset:3px}
+.footnotes{font-size:0.9em;border-top:1px solid #d9dee7;margin-top:2em;padding-top:1em}
+.footnotes ol{padding-left:1.5em}
+.footnote-back{text-decoration:none}
+blockquote{margin:1em 0 1em 1.5em;padding-left:1em;border-left:3px solid #b9983e;color:#4a5568}
+table{border-collapse:collapse;width:100%;margin:1.5em 0;font-size:0.92em}
+th,td{border:1px solid #d9dee7;padding:8px 12px;text-align:left}
+th{background:#f5f7fa;font-weight:600}
+ul,ol{padding-left:1.7em}
+p{margin:0.9em 0}
+.references li{padding-left:0.25em;margin:0.65em 0;scroll-margin-top:1em}
+.references li p{margin:0}
+.references li:target{background:#faf9f5}
+.citation-ref{text-decoration:none;white-space:nowrap}
+.citation-ref:hover{text-decoration:underline}
+strong{font-weight:600}
+em{font-style:italic}
+@media (max-width:600px){main{padding:16px}body{font-size:16px}}
+@media print{body{background:white}header{background:#071b35;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header>
+<a href="https://crail.ca/">CRAIL</a>
+<p>Canadian Review of Artificial Intelligence, Law &amp; Society</p>
+<small>DIGITUS NON EST IUDICIUM</small>
+</header>
+<main>
+<nav><a href="https://crail.ca/">Home</a> / <a href="https://crail.ca/issues.html">Issues · Vol. 1, No. 4</a> / Article 03</nav>
+<p class="meta">Vol. 1 · No. 4 · December 2026</p>
+<h1>The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI</h1>
+<div class="author">
+<strong>Dave Block</strong>
+<div>Loyola University Chicago School of Law<br/>David M. Block Law Office</div>
+</div>
+<p class="meta">Published: December 2026<br/>ISSN: 3111-458X (Online)</p>
+<section class="abstract-box">
+<h2>Abstract</h2>
+<p>At a major international legal technology conference that I attended in 2026, a legal AI vendor's engineer asked a room of lawyers, legal engineers, and industry staff how many of them trusted their legal AI output. No hand went up. Legal output that cannot be trusted obviously needs to be avoided by licensed professionals, notwithstanding pressure from legal AI vendors, innovation teams, writers in the legal press, bar association committees and “power users” to accelerate, rather than slow down, large-scale legal AI deployment. This commentary asks how a market grows around output its builders, sellers, and buyers cannot trust. Subscription counts are perhaps accurate but decidedly uninformative, because so many licensed lawyers at large firms will not use what was bought. Usage counts may be inflated by ghost logins: sessions opened to satisfy a law firm mandate to use what has been bought, yet closed without work done. Error rates are rarely independently published, and now Section 4.4(i) of the current Thomson Reuters General Terms and Conditions bars customers from benchmarking the service, naming hallucination and error rates expressly. The commentary then argues that a falling error rate makes verification harder, not easier, and that lawyers who avoid these tools for work requiring authentic law are exercising judgment and prudence, not resisting technology.</p>
+</section>
+<p><strong>Keywords:</strong> legal artificial intelligence; generative AI; trust in legal AI; AI hallucinations; legal AI error rates; ghost logins; AI adoption metrics; independent benchmarking; legal AI vendors; duty of verification; professional responsibility; professional judgment.</p>
+<h2>I. The room where no hand went up</h2>
+<p>At LEXPO 2026 in Amsterdam, an engineer from one of the world's
+largest legal AI providers opened his session with a question: how many
+of you trust your legal AI output? No hand went up. He said, "That's
+interesting," and went on with his presentation.<a class="citation-ref" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+<p>I was in the room. The panel included a practicing lawyer and a
+"legal engineer." The audience was the international legal AI industry
+itself: vendors, product developers, governance experts, firm innovation
+staff, and lawyers.</p>
+<p>Across the conference I heard the same position from every
+constituency: “Verification” is the lawyers’ problem. Every mention of
+“verification” assigned the task to one person: the lawyer who approves
+the final work product. Nobody else, in any other capacity, was said to
+carry it. No vendor, “legal engineer,” product manager or tech
+enthusiast was willing to assume responsibility for legal AI output
+accuracy.</p>
+<p>That was one conference, and a show of hands is not a survey. But the
+fact that nobody in the room expressed trust never became a subject of
+discussion, and that is the puzzle.</p>
+<p>How does an industry grow around output that its builders, sellers,
+and buyers decline to trust?</p>
+<p>Part of the answer is that the numbers used to describe this market
+do not measure trust, or use, or error.</p>
+<p>When nobody raises a hand when asked if they trust legal AI output,
+what evidence supports the notion that actual user experiences (rather
+than subscription rates) are actually growing?</p>
+<p>And who is compiling these numbers?</p>
+<h2>II. A market measured by its vendors, on terms defined by those same vendors</h2>
+<p>The legal AI market is measured almost entirely by its vendors and by
+the legal press.</p>
+<p>Unlike consumer products sellers such as Amazon, where positive and
+negative user reviews are integral to the shopping experience, legal AI
+user experiences are largely invisible to prospective buyers. Much of
+the work done by law firms for clients is confidential, and the terms of
+service of legal AI providers further inhibit the open sharing of
+positive and negative user experience.</p>
+<p>While legal AI vendors often report subscription rates to their
+shareholders and at industry conferences such as LEXPO, the actual
+utilization rates of their products by legal teams is a mystery.</p>
+<p>Once they have witnessed their third or fourth legal hallucinations,
+how many actual lawyers or paralegals continue to rely on legal AI
+products that incessantly emit bogus law, nonexistent regulations,
+contrived holding, fake quotations that are attributed to real cases,
+and fictitious legal propositions?</p>
+<p>Just as many ticket holders to sporting events generate the same
+amount of revenue whether they show up to the games or not, how many
+paid legal AI seats are barely used?</p>
+<h2>III. The gap between subscription and use: Are lawyers truly tech-shy, or do they simply have the sense to steer clear of bad legal AI output?</h2>
+<p>According to one survey, about one lawyer in five at the largest
+firms used the firm’s AI legal assistant regularly in 2025. That figure
+comes from Artificial Lawyer’s report on the SKILLS survey of 100 large
+firms, most of them American. Oz Benamram, who leads SKILLS, noted that
+some firms had stopped using Harvey (four) and CoCounsel (nine), citing
+cost and a lack of return.<a class="citation-ref" href="#ref-2" aria-label="Reference 2">[2]</a> The report notably makes no mention of
+lawyer distrust of legal AI output as a reason for discontinuing use of
+these services.</p>
+<p>This writer’s observation: Idle seats persist because a seat can be
+worth buying without being worth using for legal research or other
+generative output. A tool that can organize timelines, summarize
+reliable material that the lawyer supplies, format documents, and
+brainstorm can be valuable in parts of a legal practice – even though
+its generated original research output remains untrustworthy, if not
+dangerous.</p>
+<p>Idle seats and unused legal AI capacity were a dominant theme at the
+LEXPO conference. What reasons did speakers give for plateaus in
+reported legal AI usage, at a time that AI deployment is growing in
+other industries?</p>
+<h3>The Luddite explanation</h3>
+<p>The firms' public explanation for the gap is often training. On this
+account, lawyers who truly understand the system see its economies, as
+shown by the "power users" who become evangelists inside the firm. Those
+who hold back are labeled as tech-shy. Firms have mobilized innovation
+teams, at great expense, to move the laggards along, with limited
+success. That assumption dominated LEXPO.</p>
+<p>One account from inside a firm shows the assumption at work. In
+mid-2026 Arlo Devlin-Brown, a former federal prosecutor and former
+large-firm partner, described a lunch with a partner at an Am Law 50
+firm that holds a Harvey license. The partner could see the firm's usage
+metrics. He was among the top users, far above nearly all of the
+associates, and he put it in one sentence: "The associates aren't using
+it." His word for them was Luddites.<a class="citation-ref" href="#ref-3" aria-label="Reference 3">[3]</a> Devlin-Brown drew a different
+lesson than I do. He argued that associates must master the tools, and
+he separated skilled use from merely opening the chatbot.</p>
+<p>The Luddite explanation does not survive contact with the
+profession's history. Lawyers moved from bound reporters to online
+research without being dragged. The original Westlaw and Lexis, with
+their Boolean search syntax, took real training to learn. Today's AI
+tools take almost none; a lawyer types a question in plain English.
+Difficulty is not what holds these lawyers back.</p>
+<p>The associates may be onto something. Consider what happened to
+Joshua Upin, a partner at Royer Cooper Cohen Braunfeld, in the spring of
+2026.<a class="citation-ref" href="#ref-4" aria-label="Reference 4">[4]</a></p>
+<p>His firm was piloting Harvey with a view to adopting it. What drew
+the firm in, he wrote, was the platform's focus on legal practice and,
+above all, its tie-in with LexisNexis, which Harvey promotes as a
+knowledge layer that mitigates the risk of hallucination. Upin took the
+precaution a careful lawyer would take. He switched on Ask LexisNexis as
+the only source for his session.</p>
+<p>Harvey then handed him a case. Burnosky v. Woodward, 2020 WL 6375447,
+arrived complete with a court, a decision date, a pin cite, and a
+holding that fit his argument exactly. It sat in the draft beside a
+genuine authority and looked no different.</p>
+<p>Upin ran it through Westlaw. There is no Burnosky v. Woodward. The
+citation number is real, but it belongs to Robinson v. Wilkie, a case
+that has nothing to do with his matter. The format tells the rest. A
+session restricted to LexisNexis had produced a Westlaw citation, the
+locator system of Harvey's largest competitor. The source control had
+not controlled the source.</p>
+<p>"I don't know whether to laugh or cry," Upin wrote.</p>
+<p>He caught it because he checked. The fabrication would have survived
+a glance, and a search on the number alone would have returned a real
+case. This was the product in its most protected configuration, in the
+hands of a partner evaluating it, and it invented the law he needed.</p>
+<p>A lawyer who has seen that happen, or heard of it, and then declines
+to draft from the tool is not afraid of technology. The idea that
+tech-literate lawyers simply steer clear of output that may be
+fabricated never entered the discussion at LEXPO.</p>
+<p>As any user of today’s AI knows, the interface is user-friendly – to
+an extreme. It is far more likely that lawyers who shy away from legal
+AI are protecting themselves against bogus output than that they have
+some aversion to technology. They are under pressure to adapt to AI
+products that fabricate output, and sometimes they go to extreme
+measures to pretend that they are actually using them.</p>
+<h2>IV. Ghost logins: the Dead Souls analogy</h2>
+<p>A ghost login is a session opened to be counted. The lawyer signs in,
+the dashboard records an active user, and no legal work passes through
+the tool.</p>
+<p>The term is not mine. At LEXPO, an industry executive used it from
+the stage to describe lawyers who log into a firm's AI system for a
+moment and log off, leaving an audit trail of use without having done
+anything.<a class="citation-ref" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+<p>How common the practice is remains unmeasurable, but a Harvey blog
+dated May 13, 2026 notes that “A firm might have impressive monthly user
+counts, but if lawyers are only logging in once or twice a month, AI has
+not yet become part of the daily rhythm of practice.”<a class="citation-ref" href="#ref-5" aria-label="Reference 5">[5]</a></p>
+<p>The mechanism is ordinary. A firm buys seats, then mandates their
+use. The mandate is enforced with the metric the dashboard supplies,
+which is the login or the active user. Once the login is the target, the
+login is what the firm receives.</p>
+<p>Gogol wrote the structure in 1842 in his novel “Dead Souls.” Serfs
+are property in this Russian setting, and they can be mortgaged like any
+other property. Chichikov travels the provinces “buying” serfs who have
+died since the last census. On the rolls they are still alive, their
+owners still pay tax on them, and a bank will lend against them as
+assets.<a class="citation-ref" href="#ref-6" aria-label="Reference 6">[6]</a> Everyone in the transaction is leveraging souls that are
+dead. The paper says otherwise, and the paper is what gets
+mortgaged.</p>
+<p>The parallel is exact in one respect. The ghost seat stays on the
+roll until the next count, and the count is taken by a party who cares
+about reporting a full roll. Active-user figures feed renewal decisions
+inside the firm and revenue and valuation figures outside it. On paper,
+the seat is being actively used – even if to no purpose.</p>
+<h2>V. Legal AI fabrication rate: what is tolerable?</h2>
+<p>It is natural to assume that as time goes on and legal AI products
+become more mature, the hallucination problem should ebb.</p>
+<p>But let us assume that legal AI fabrications can somehow drop to a
+rate of 0.2% – a level that Harvey has claimed to reach.<a class="citation-ref" href="#ref-7" aria-label="Reference 7">[7]</a></p>
+<p>Is “verification” possible in such a setting?</p>
+<p>If you are a lawyer reading this, what is your tolerance for
+fabricated AI output – emitted in the interests of saving time and
+money?</p>
+<p>Are you willing to accept that two out of every thousand legal
+propositions that you put forth to a client, or a court, are utterly
+bogus?</p>
+<h3>Why two in a thousand is harder than two in three</h3>
+<p>A tool that is wrong most of the time gets checked line by line, or
+abandoned. A tool that is wrong twice in a thousand invites reliance,
+and its errors arrive looking exactly like its accurate output. Fake
+cases, bogus citations, nonexistent regulations, invented holdings, and
+contrived quotations attributed to real opinions carry no marker. The
+lower the rate, the less often the reader is reminded to look, and the
+harder each remaining fabrication is to find.</p>
+<p>In October, 2024, a Harvey blog claimed to reach a legal
+hallucination rate of about 0.2%.<a class="citation-ref" href="#ref-7" aria-label="Reference 7">[7]</a> This applied, however, only to
+tasks that Harvey describes as “a subset” of “BigLaw Bench” tasks that
+require “reasoning” over “multiple long documents.”<a class="citation-ref" href="#ref-7" aria-label="Reference 7">[7]</a> The rate was
+“computed as the number of sentences containing a hallucinated claim
+divided by the total number of sentences in a response.”<a class="citation-ref" href="#ref-7" aria-label="Reference 7">[7]</a></p>
+<p>Take Harvey's figure at face value – and for the moment, accept their
+premise that one can measure improvised legal fabrications by dividing
+the number of sentences containing legal AI hallucinations during a
+“reasoning” process by the total number of sentences in tested
+documents. Suppose a lawyer accepts two fabricated propositions per
+thousand in exchange for time saved. How will she find them?</p>
+<p>What methodology did Harvey use to discover two bogus sentences in a
+thousand in a test of their own design?</p>
+<p>How serious were the fabrications?</p>
+<p>Were the “multiple long documents” themselves verified as
+authentic?</p>
+<p>For restaurant reviews, or even GPS readings, an error rate of one in
+a hundred is tolerable. For legal work it is not. A citation is a
+warrant that the law exists and says what the lawyer claims. An
+undetected fabrication is like an air bag that does not deploy: the
+defect is discovered in the crash.</p>
+<p>And the premise of Section I still holds. If nobody trusts the
+output, every output must be checked, whatever the rate.</p>
+<h2>VI. Thomson Reuters Section 4.4(i): Shutting down comparative legal AI error measurements</h2>
+<p>Since September 1, 2026, the Thomson Reuters General Terms and
+Conditions (US Version 6.0, also binding Canadian customers) have barred
+customers from benchmarking the service.<a class="citation-ref" href="#ref-8" aria-label="Reference 8">[8]</a></p>
+<p>Section 4.4(i) prohibits using the Services for evaluation, scoring,
+comparison, or benchmarking against any other service, industry
+benchmark, or standard. Its list of forbidden subjects includes
+accuracy, citations, and "hallucination or error rates."<a class="citation-ref" href="#ref-9" aria-label="Reference 9">[9]</a> The meaning
+of these words is unambiguous – if you’re a lawyer or a law firm, you
+can use Thomson Reuters output but you may not compare it to
+anything.</p>
+<p>Before this contractual provision froze comparative metrics on
+Thomson Reuters legal AI output, what did we know?</p>
+<p>The peer-reviewed “Hallucination-Free? Assessing the Reliability of
+Leading AI Legal Research Tools” published in April 2025 found that
+Thomson Reuters Westlaw AI Assisted Research and Ask Practical Law AI
+hallucinated between 17% and 33% of the time.<a class="citation-ref" href="#ref-10" aria-label="Reference 10">[10]</a></p>
+<p>Will there again ever be another study that includes Thomson Reuters
+legal hallucination rates?</p>
+<p><em><strong>Thomson Reuters contractual terms puts attorneys in the
+position of assuming massive amounts of risk. It is apparently no longer
+possible to quantify that risk relative to other legal
+AI.</strong></em></p>
+<p>Section 3.1 of the September 1, 2026 Thomson Reuters TOS states that
+attorneys expressly acknowledge the legal AI hallucination risk from
+using this company’s products.</p>
+<p>Therefore, any lawyer using these AI offerings should assume that the
+output may be utterly fabricated – and that the vendor assumes no
+responsibility whatsoever for it. To reinforce this point, Thomson
+Reuters states in Section 14.4 that their services and content are
+provided “as is” which reinforces Section 3.2: “Thomson Reuters shall
+not be liable for Customer’s use, modification, or reliance on any
+Output, including where used for consequential decision-making.”</p>
+<p>One would think that before entertaining the use of such
+admittedly-flawed services, a conscientious attorney would want to
+measure changes in the rates of Thomson Reuters legal AI hallucinations
+as the years go on. However, Section 4.4(i) effectively ensures that no
+Thomson Reuters customer will participate in reporting or tabulating
+relative legal AI fabrication rates using Westlaw or other Thomson
+Reuters output.</p>
+<p>“Any other service” would include Lexis, Wolters Kluwer, Clio and
+other major legal AI providers.</p>
+<p>“Industry benchmark” would include studies such as the Stanford study
+quoted above.</p>
+<p>And the fact that Thomson Reuters output cannot be compared to
+“standard” whatsoever tells us that the company has recused itself from
+any discussion of its products’ legal fabrications.</p>
+<p>Nonetheless, Thomson Reuters itself stated in 2026 that their
+“CoCounsel Legal dramatically reduces hallucination risk.”<a class="citation-ref" href="#ref-11" aria-label="Reference 11">[11]</a></p>
+<p>How much has the risk been “dramatically” reduced?</p>
+<p>We may never know. The effect of the September, 2026 change in
+Thomson Reuters TOS appears chilling. What law firm will be willing to
+risk a cutoff of Westlaw by reporting the company’s error rates?</p>
+<h2>VII. Why the silence holds</h2>
+<h3>It is not profitable to talk about it</h3>
+<p>Law firms have committed very large sums to innovation teams, legal
+technology administrators, software developers, and vendor contracts so
+as not to fall behind their competitors. The spending is justified by
+workflow: time and money saved. Fabricated output is treated as a
+temporary annoyance. The expectation is that technical experts will weed
+hallucinations out as the products mature, and nobody wants to fall
+behind while that happens.</p>
+<p>So a vendor that is not in the business of mitigating hallucinations
+has an obvious course, which is to say nothing. Why raise a subject that
+gets in the way of a product demonstration, a sales presentation, or a
+fundraising round? The subject is sidelined because it interferes with
+making money, saving time, and feeling up to date. No conspiracy is
+needed. The silence is each party's separate interest.</p>
+<p>LEXPO supplied the candid version. On the same day as the show of
+hands, the head of sales at one of the largest legal information
+companies was asked what would be lost if attorneys abandoned
+hallucination-prone software. Her answer was the time and money savings
+the vendors offer.<a class="citation-ref" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+<h3>Who carries the risk</h3>
+<p>Since only lawyers carry the duty to verify, the decision whether the
+technology carries too much risk rests with them. It does not rest with
+the managing partners urging adoption, the vendors, the legal engineers,
+or the innovation teams. It rests with the lawyer who signs the document
+and so warrants that the law in it is real.</p>
+<p>What sense does it make, in any universe, for lawyers who advise
+clients on risk management to become beta testers and shock absorbers
+for software products that emit bogus law?</p>
+<h2>VIII. The sculptor's rule: where legal AI belongs</h2>
+<p>A lawyer facing a drafting task with legal AI available has three
+choices.</p>
+<ol type="1">
+<li><p>Let the AI generate the first draft.</p></li>
+<li><p>Write the first draft and let the AI revise it.</p></li>
+<li><p>Leave the AI out entirely.</p></li>
+</ol>
+<p>In the current climate the third choice sounds eccentric. The
+evidence above says it is common, and that for one class of work it is
+correct. For a first draft of anything that depends on authentic law,
+accurate citation, or a faithful statement of a holding, avoidance is
+the sound choice once the reliability of the output is counted.</p>
+<p>That is not a case against the tools. Writing in 2019 about
+conversational AI, Mingke Luo compared the builder of an AI product to a
+sculptor. A sculptor must know the chisel in his hand. The tools are
+much the same for everyone, and the result depends on the artist. For
+AI, he wrote, that means knowing what the technology is good at and what
+it is not, and steering around the places where it does not fit.<a class="citation-ref" href="#ref-12" aria-label="Reference 12">[12]</a></p>
+<p>The old studio instruction makes the same point. To sculpt a horse,
+chip away everything that is not the horse. Identify where the tool does
+not belong before you start using it. What remains after the filter can
+be valuable.</p>
+<p>With research and advocacy that rest on legal authority set aside,
+what remains is a tool that can organize timelines, summarize reliable
+material the lawyer supplies, format documents, and brainstorm. Skip the
+first step, and the output of every task is contaminated by the question
+of what in it is real.</p>
+<h2 id="references">References</h2>
+<ol class="references">
+<li id="ref-1">
+<p>Author's observations at LEXPO 2026, Amsterdam, June 2026. Speakers
+are not named.</p>
+</li>
+<li id="ref-2">
+<p>Artificial Lawyer, "Which Legal AI Tools Are Law Firms Actually
+Using?" (June 2, 2025), reporting the SKILLS survey.</p>
+</li>
+<li id="ref-3">
+<p>Arlo Devlin-Brown, LinkedIn post beginning "The associates aren't
+using it" (2026), <a href="https://lnkd.in/p/gdyRK-SW">https://lnkd.in/p/gdyRK-SW</a>.</p>
+</li>
+<li id="ref-4">
+<p>Joshua Upin, LinkedIn post, "Harvey Done Lost its Artificial Mind
+this Morning!" (2026), <a href="https://lnkd.in/p/gSmAXjKV">https://lnkd.in/p/gSmAXjKV</a>.</p>
+</li>
+<li id="ref-5">
+<p>Harvey Team, "10 Adoption Metrics That Show Your Firm’s AI
+Transformation is Happening" (May 13, 2026),
+<a href="https://www.harvey.ai/blog/10-legal-ai-adoption-metrics-for-law-firms">https://www.harvey.ai/blog/10-legal-ai-adoption-metrics-for-law-firms</a>.</p>
+</li>
+<li id="ref-6">
+<p>Nikolai Gogol, Dead Souls (1842).</p>
+</li>
+<li id="ref-7">
+<p>Harvey (October 7, 2024), <a href="https://www.harvey.ai/blog/biglaw-bench-hallucinations">"BigLaw
+Bench: Hallucinations"</a>.</p>
+</li>
+<li id="ref-8">
+<p>Thomson Reuters Canada, "Terms of use,"
+<a href="https://www.thomsonreuters.ca/en/terms-of-use.html">https://www.thomsonreuters.ca/en/terms-of-use.html</a>.</p>
+</li>
+<li id="ref-9">
+<p>Thomson Reuters, General Terms and Conditions, US Version 6.0, last
+modified September 1, 2026, §§3.1–3.5, 4.4(i), 6.2, 6.3, 14.3, 14.4,
+16.4, 17.1, 17.3, 19.7, 19.9, 19.13.</p>
+</li>
+<li id="ref-10">
+<p>Varun Magesh et al., "Hallucination-Free? Assessing the Reliability
+of Leading AI Legal Research Tools," Journal of Empirical Legal Studies
+22(2) (2025), 216–242, <a href="https://isps.yale.edu/resource/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools">https://isps.yale.edu/resource/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools</a>.</p>
+</li>
+<li id="ref-11">
+<p>Thomson Reuters, "Beyond chatbots: How CoCounsel Legal delivers AI
+legal research you can trust" (March 19, 2026), <a href="https://legal.thomsonreuters.com/blog/beyond-chatbots-how-cocounsel-legal-delivers-ai-legal-research-you-can-trust/">https://legal.thomsonreuters.com/blog/beyond-chatbots-how-cocounsel-legal-delivers-ai-legal-research-you-can-trust/</a>.</p>
+</li>
+<li id="ref-12">
+<p>Mingke Luo, "人工智障 2：你看到的AI与智能无关"
+("Artificially-Intelligently Challenged 2: The AI You See Has Nothing to
+Do with Intelligence"), published January 16, 2019; republished by
+Huxiu, May 10, 2022, <a href="https://m.huxiu.com/article/550999.html">https://m.huxiu.com/article/550999.html</a>.</p>
+</li>
+</ol>
+<footer><a href="https://crail.ca/issues.html">Back to issue contents</a><p>© 2026 · Authors retain copyright. CRAIL — Canadian Review of Artificial Intelligence, Law &amp; Society. ISSN 3111-458X (Online).</p></footer>
+</main>
+</body>
+</html>
