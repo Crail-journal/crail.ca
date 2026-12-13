@@ -150,7 +150,8 @@
  <nav class="issue-tabs" aria-label="Issues">
  <a class="issue-tab" href="#issue-1" data-issue="issue-1">Vol. 1, No. 1</a>
  <a class="issue-tab" href="#issue-2" data-issue="issue-2">Vol. 1, No. 2</a>
- <a class="issue-tab active" href="#issue-3" data-issue="issue-3">Vol. 1, No. 3</a>
+ <a class="issue-tab" href="#issue-3" data-issue="issue-3">Vol. 1, No. 3</a>
+ <a class="issue-tab active" href="#issue-4" data-issue="issue-4" aria-current="page">Vol. 1, No. 4</a>
  </nav>
 
 
@@ -378,7 +379,7 @@
 </div>
 </article>
 </section>
- <section id="issue-3">
+ <section id="issue-3" hidden>
 <div class="issue-head">
 <div class="issue-summary">
 <p>November 2026 · Fall 2026, Part III</p>
@@ -422,6 +423,74 @@
 </div>
 </article>
 </section>
+<section id="issue-4">
+<div class="issue-head">
+<div class="issue-summary">
+<p>December 2026 · Winter 2026, Part I</p>
+<a class="btn full-issue" data-goatcounter-click="PDF-Full-Issue-04" data-goatcounter-no-session="1" href="CRAIL_Vol.1_No.4-2026-December.pdf">Full Issue PDF</a>
+</div>
+</div>
+<article class="article">
+<div class="article-row">
+<div class="article-main">
+<h3><a class="article-title-link" href="landing-04-01.html">Governing AI Competition: The European Coal and Steel Community and U.S.–China Strategic Stability</a></h3>
+<p class="meta">John Gao · pp. 11–40</p>
+</div>
+<div class="buttons"><a class="btn" href="landing-04-01.html">Article Details</a>
+<a class="btn" href="Article-001-No.4-2026-December.html">HTML</a>
+<a class="btn pdf" data-goatcounter-click="PDF-No4-Article-01" data-goatcounter-no-session="1" href="Article-001-No.4-2026-December.pdf">PDF</a>
+</div>
+</div>
+</article>
+<article class="article">
+<div class="article-row">
+<div class="article-main">
+<h3><a class="article-title-link" href="landing-04-02.html">The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems</a></h3>
+<p class="meta">Ryan Feller · pp. 41–86</p>
+</div>
+<div class="buttons"><a class="btn" href="landing-04-02.html">Article Details</a>
+<a class="btn" href="Article-002-No.4-2026-December.html">HTML</a>
+<a class="btn pdf" data-goatcounter-click="PDF-No4-Article-02" data-goatcounter-no-session="1" href="Article-002-No.4-2026-December.pdf">PDF</a>
+</div>
+</div>
+</article>
+<article class="article">
+<div class="article-row">
+<div class="article-main">
+<h3><a class="article-title-link" href="landing-04-03.html">The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI</a></h3>
+<p class="meta">Dave Block · pp. 87–95</p>
+</div>
+<div class="buttons"><a class="btn" href="landing-04-03.html">Article Details</a>
+<a class="btn" href="Article-003-No.4-2026-December.html">HTML</a>
+<a class="btn pdf" data-goatcounter-click="PDF-No4-Article-03" data-goatcounter-no-session="1" href="Article-003-No.4-2026-December.pdf">PDF</a>
+</div>
+</div>
+</article>
+<article class="article">
+<div class="article-row">
+<div class="article-main">
+<h3><a class="article-title-link" href="landing-04-04.html">Beyond Artificial Intelligence: The Abdication of Judgment and the Crisis of Human Conscience</a></h3>
+<p class="meta">Dr. Adel Kildeev · pp. 96–136</p>
+</div>
+<div class="buttons"><a class="btn" href="landing-04-04.html">Article Details</a>
+<a class="btn" href="Article-004-No.4-2026-December.html">HTML</a>
+<a class="btn pdf" data-goatcounter-click="PDF-No4-Article-04" data-goatcounter-no-session="1" href="Article-004-No.4-2026-December.pdf">PDF</a>
+</div>
+</div>
+</article>
+<article class="article">
+<div class="article-row">
+<div class="article-main">
+<h3><a class="article-title-link" href="landing-04-05.html">Predatory Journals: The Curious Business of Academic Profanation</a></h3>
+<p class="meta">Dr. Adel Kildeev · pp. 137–166</p>
+</div>
+<div class="buttons"><a class="btn" href="landing-04-05.html">Article Details</a>
+<a class="btn" href="Article-005-No.4-2026-December.html">HTML</a>
+<a class="btn pdf" data-goatcounter-click="PDF-No4-Article-05" data-goatcounter-no-session="1" href="Article-005-No.4-2026-December.pdf">PDF</a>
+</div>
+</div>
+</article>
+</section>
 </main>
 
 
@@ -454,10 +523,10 @@
 
 
  const requested = location.hash.replace('#', '');
-if (requested === 'issue-1' || requested === 'issue-2' || requested === 'issue-3') {
+if (sections.some(section => section.id === requested)) {
  showIssue(requested);
 } else {
- showIssue('issue-3');
+ showIssue('issue-4');
 }
 })();
 </script>
