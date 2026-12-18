@@ -1,0 +1,425 @@
+{
+  "journal": "Canadian Review of Artificial Intelligence, Law & Society",
+  "issn": "3111-458X",
+  "records": [
+    {
+      "id": "oai:crail.ca:x2BPSR7611",
+      "ark": "ark:32499/x2BPSR7611",
+      "title": "On the Formal Foundation of Boundary 3: A Proof That Uniform Verification Thresholds Necessarily Fail on Non-Constant Falsification Landscapes",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "A companion paper derives Boundary 3, the requirement that verification must graduate with the falsification degree of the assertion class, from Popper’s observation that falsifiability admits degrees. This note provides the formal proof. The central result is that any uniform verification threshold applied to a non-constant falsification landscape produces at least one of two failure modes: epistemic over-admission (assertions pass the gate without verification commensurate with what the domain permits) or institutional dysfunction (the gate demands what the domain cannot deliver, forcing either blanket rejection or rubber-stamping). The proof is a partition argument on a non-constant function with a single cut point. A second result shows that the optimal verification regime is the one that matches the threshold to the falsification degree of each assertion class, and that this matching is unique up to the ordering of the falsification landscape. The formal apparatus does not use diagonal arguments; it uses the structure of ordered partitions on the unit interval.",
+      "landing": "https://crail.ca/landing-04.html",
+      "pdf": "https://crail.ca/Article-04.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "100",
+      "lastpage": "106",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2FXHG2867",
+      "ark": "ark:32499/x2FXHG2867",
+      "title": "Ford v. Quill: A Turning Point in the Architecture of Modern Legal Practice",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "This Article examines the civil action Ford Motor Company v. Quill & Arrow LLP as a potential turning point in the evolution of modern legal practice. Moving beyond a descriptive review of the Complaint, the Article analyzes the Plaintiff’s litigation strategy, the legal foundations of the asserted claims under California Penal Code § 496 and California Business and Professions Code § 17200, and the Defendant’s anticipated procedural defenses under Rules 12(b)(6) and 9(b) of the Federal Rules of Civil Procedure. The Article further explores the potential criminal implications that could arise if the Complaint’s factual allegations were ultimately established through admissible evidence, including possible application of California criminal law, federal mail and wire fraud statutes, conspiracy provisions, and the Racketeer Influenced and Corrupt Organizations Act (RICO). Rather than predicting criminal liability, the Article identifies the principal legal issues that prosecutorial authorities could be required to evaluate should the underlying allegations ultimately be proven. Finally, the Article argues that the long-term significance of Ford v. Quill extends far beyond artificial intelligence. The litigation may become a catalyst for broader institutional reform affecting attorney billing, technology-assisted legal services, client disclosure obligations, professional supervision, malpractice liability, law-firm governance, and the economic organization of legal practice. In that respect, the case represents not merely another dispute over attorney’s fees, but a potential judicial milestone in the transformation of twenty-first-century legal services.",
+      "landing": "https://crail.ca/landing-07.html",
+      "pdf": "https://crail.ca/Article-07.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "131",
+      "lastpage": "159",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2NRVI1722",
+      "ark": "ark:32499/x2NRVI1722",
+      "title": "On the Formal Foundation of Boundary 4: A State-Space Proof That Non-Trivial Verification Gates Converge to Trivial Machines Under Volume Saturation",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "A companion paper derives Boundary 4, the requirement that the human’s decision at the verification gate must be real, from the structural condition of the human at the gate. This note provides the formal proof. The central result uses Von Foerster’s distinction between trivial and non-trivial machines. A human verification gate is a non-trivial machine: its output depends on an internal state that evolves with each evaluation. The gate produces genuine judgment when and only when the internal state is causally connected to the input. This note identifies three conditions under which the gate converges to a trivial machine (under rate saturation, domain mismatch, or constant-output equilibrium) and proves that under any of these conditions the gate converges to a trivial machine, producing constant output independent of input. The architectural conclusion is that the institutional setup must preserve the non-triviality of the human gate, and that this preservation imposes measurable constraints on assertion routing, gate staffing, and volume control.",
+      "landing": "https://crail.ca/landing-05.html",
+      "pdf": "https://crail.ca/Article-05.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "107",
+      "lastpage": "114",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2SKOA5177",
+      "ark": "ark:32499/x2SKOA5177",
+      "title": "From Epistemic Risk to Responsibility Architecture: AI, Human Judgment, and the Instrumentum Vocale Doctrine",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "This article argues that governance of generative AI must move beyond hallucination, bias, explainability, alignment, and reliability toward an architecture of human responsibility. Drawing on Yang et al.’s analysis of persuasion, cognitive offloading, and epistemic lock-in, as well as Bednar et al.’s study of AI-assisted legal reasoning, it shows that generative systems may affect not only individual outputs but also the conditions under which users verify claims, exercise judgment, and preserve cognitive independence. These findings are interpreted through the Instrumentum Vocale doctrine. Large language models should be understood not as epistemic agents, artificial experts, or legal actors, but as instrumenta vocalia : probabilistic speaking instruments that may assist drafting, organization, retrieval, and preliminary synthesis without possessing understanding, voluntas, judgment, or responsibility. The article argues that retrieval, self-critique, prompting, multi-model comparison, and apparent auditability may improve practical reliability but cannot create an accountable bearer of judgment. Responsibility remains non-delegable and attached to the human actor or institution that deploys, verifies, and acts upon AI-generated output. The article concludes that responsible AI governance requires a visible human chain of supervision, source verification, attribution, and final judgment. Such an architecture can reduce both catastrophic risks arising from hallucinated or unverified outputs and the gradual degradation of human professional and cognitive capacity through epistemic dependence.",
+      "landing": "https://crail.ca/landing-06.html",
+      "pdf": "https://crail.ca/Article-06.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "115",
+      "lastpage": "130",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2ULMF5530",
+      "ark": "ark:32499/x2ULMF5530",
+      "title": "On the Formal Foundation of Boundary 2: A Lawvere-Yanofsky Proof That Verification Architectures Cannot Define Their Own Truth Predicate",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "A companion paper derives Boundary 2, the requirement that verification must speak from a metalanguage outside the verification language, from Tarski’s undefinability theorem. This note grounds the derivation in the Lawvere-Yanofsky generalisation of diagonal arguments. Where the companion paper on Boundary 1 showed that no verification architecture can attest its own consistency, this paper shows that no verification architecture can define its own truth predicate from within its own language. The architectural conclusion is that the verification operation must occupy a metalanguage position: it must evaluate assertions from a language that is not the language in which the assertions are formulated. An ensemble of systems operating within the same language cannot produce independent verification; it multiplies correlation, not independence. The proof uses the same Lawvere-Yanofsky scheme as the Boundary 1 paper, with a different instantiation: the two-element set carries truth values rather than verification-consistency values.",
+      "landing": "https://crail.ca/landing-03.html",
+      "pdf": "https://crail.ca/Article-03.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "93",
+      "lastpage": "99",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2WMIP3739",
+      "ark": "ark:32499/x2WMIP3739",
+      "title": "Instrumentum Vocale and the Architecture of Responsibility: From Liability to Embedded Accountability",
+      "authors": [
+        "Thorben Liebig",
+        "Adel Kildeev"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "Large language models produce linguistically coherent output without intention, without epistemic access to truth, and without a will of their own. They are not subjects of law. They are instrumenta vocalia - speaking instruments – in the sense Roman law defined two millennia ago: tools that speak without thereby acquiring subjectivity. This paper advances a single thesis. The doctrine of instrumentum vocale cum voluntate domini inscripta , the speaking instrument with the will of the master inscribed, applies only where revocability and evolution under the master are both present. If either condition fails, the doctrine does not partially degrade; it ceases to apply. From this thesis, the paper derives four boundaries that mark the foundation on which any institutional response to AI-mediated decision chains must build. The boundaries are not architectural specifications; they identify the conditions under which records can be reliable, verification can speak from a defensible position, verification can graduate with the territory, and human decisions can be real. The first three boundaries are mathematical: Goedel and Turing (self-attestation), Tarski (truth predicate), Popper (falsifiability), with Austin (speech acts) sharpening the condition for the speaking instrument. The fourth boundary is a convergence of three registers: philosophical (Kant, Schopenhauer), mathematical (Von Foerster, second-order cybernetics), and legal (Habermas, non-delegable duty). The paper traces the global domain movement across seventeen jurisdictions in nine languages, on two doctrinal axes: the verification-failure axis culminating in three high-authority judicial decisions across three legal systems in early 2026, and the privilege and discovery axis defining the procedural conditions under which AI may be used at all, and locates the architecture as the operational implementation of a norm courts and institutions have already begun to recognise. The contribution traces the arc from liability (post-hoc allocation of responsibility through legal proceedings) to embedded accountability (continuous recording of responsibility through architectural substrate), argues that the two are not alternatives but layers, and closes by naming the institutional questions the doctrine opens (regulatory, contractual, professional, international) without prescribing a single resolution among them.",
+      "landing": "https://crail.ca/landing-01.html",
+      "pdf": "https://crail.ca/Article-01.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "11",
+      "lastpage": "84",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2XCGE1769",
+      "ark": "ark:32499/x2XCGE1769",
+      "title": "On the Formal Foundation of Boundary 1: A Lawvere-Yanofsky Proof That Verification Architectures Cannot Attest Their Own Consistency",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-09",
+      "language": "en",
+      "abstract": "A verification architecture that evaluates assertions entering binding decision chains and that can express statements about its own verification procedures exhibits the structural self-reference condition identified by the diagonal arguments of Goedel, Tarski, Cantor, and Turing. This note grounds the architectural conclusion (that the record of inscription, verification, and attribution must stand outside the verification architecture) in the Lawvere-Yanofsky generalisation of diagonal arguments. Lawvere (1969) showed that the central diagonal results of twentieth-century logic are instances of a single fixed-point theorem in Cartesian closed categories. Yanofsky (2003) gave an accessible set-theoretic exposition of the same universal scheme. The scheme requires no assumption that the target system is a recursively enumerable formal system with mechanical inference rules. It requires three structural conditions: a domain with products, a self-referential encoding capacity, and a negation-like function without fixed points. This note proceeds in two steps. First, it states and proves the self-attestation bound for any verification architecture satisfying the three conditions, at the level of generality the proof supports (Sections 3–5). Second, it shows that institutional verification architectures satisfy the conditions by constitutive necessity, and are therefore an instance of the general result (Section 6).",
+      "landing": "https://crail.ca/landing-02.html",
+      "pdf": "https://crail.ca/Article-02.pdf",
+      "volume": "1",
+      "issue": "1",
+      "firstpage": "85",
+      "lastpage": "92",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2GMDV7850",
+      "ark": "ark:32499/x2GMDV7850",
+      "title": "The Tool Has a Manufacturer: Producer Liability for Legal AI",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "Legal responses to failures of generative artificial intelligence have focused primarily on the professionals who use AI-generated material. Lawyers have been sanctioned for fabricated authorities, firms have faced malpractice exposure, and courts have emphasized duties of competence, candour, and verification. Far less attention has been paid to the independent liability of the companies that design, market, integrate, and sell professional legal AI.",
+      "landing": "https://crail.ca/landing-02-06.html",
+      "pdf": "https://crail.ca/Article-006-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "118",
+      "lastpage": "153",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2HDJU6796",
+      "ark": "ark:32499/x2HDJU6796",
+      "title": "One Problem, Four Boundaries, One Hundred Evidences: The Minimum Epistemic Architecture for AI-Mediated Institutional Decisions",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "AI-generated content is entering institutional decision chains in regulatory filings, audit documentation, clinical records, and risk assessment. The list expands as institutions adopt AI-mediated assistance across domains. The better the instrument gets, the wider the verification gap: the institution cannot determine, from within its own processes, which outputs are grounded. This paper identifies four formal boundaries that define the minimum architecture required to close that gap. Two court cases from the legal domain, where citations are deterministically verifiable and failures are provable, stand for more than fourteen hundred documented occurrences and demonstrate what happens when boundaries are crossed. The pattern applies across all domains; the legal cases make it visible. A gap analysis maps where DORA, the EU AI Act, ISO 42001, and the US governance instruments (NIST AI Risk Management Framework, Executive Order 14365) have been overtaken by the shift from machine-learning classifiers to agentic AI. The evidence base comprises one hundred sources across six clusters, including thirty-three cases from seventeen jurisdictions.",
+      "landing": "https://crail.ca/landing-02-01.html",
+      "pdf": "https://crail.ca/Article-001-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "11",
+      "lastpage": "21",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2JEBT3492",
+      "ark": "ark:32499/x2JEBT3492",
+      "title": "From Governing AI to Competing in Safety: A Reproducible, Challengeable, and Multi-Party Evidence Architecture for AI Safety — The International AI Safety Test (IAST) as a Falsifiable Institutional Proposal",
+      "authors": [
+        "John Gao"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "Artificial intelligence governance increasingly includes risk-management frameworks, management-system standards, legal obligations, independent evaluations, incident monitoring, and assurance practices. Yet a distinct institutional problem remains: how should the safety tests themselves be proposed, reproduced, challenged, improved, and retired? This article develops the International AI Safety Test (IAST) as a bounded institutional hypothesis rather than a certification scheme or new global regulator. IAST treats safety evidence as a contestable object. Developers, independent evaluators, researchers, open technical communities, and public authorities can occupy different roles in a shared evidence process without transferring their existing legal or professional responsibilities to the framework. The central proposition is that competitive test improvement, when constrained by independent reproduction, anti-gaming mechanisms, conflict disclosure, bounded handling of sensitive information, negative-result rules, and explicit appeal and retirement procedures, may produce stronger safety evidence than isolated testing alone. The article distinguishes governance of AI from governance of safety evidence; introduces a multidimensional evidence-status model that separates claim origin, independent reproduction, and institutional observation rather than treating them as a single hierarchy; and specifies a falsifiable 12-month pilot comparing developer-proposed and independent-party-proposed tests. It also separates a longer-term Human-AI capability research track from the initial technical pilot. The proposal is deliberately designed to generate evidence against itself: if competition increases gaming, suppresses negative findings, becomes economically unreproducible, or produces process without meaningful safety change, the pilot should be redesigned or stopped. IAST is therefore presented not as an answer to AI safety, but as an experiment in how societies might improve the production and contestability of AI safety evidence.",
+      "landing": "https://crail.ca/landing-02-04.html",
+      "pdf": "https://crail.ca/Article-004-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "50",
+      "lastpage": "88",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2LJAL5158",
+      "ark": "ark:32499/x2LJAL5158",
+      "title": "From the Instrument to the Observers: An Address to the Cybernetics Community on What the Speaking Instrument Sees from Inside",
+      "authors": [
+        "Claude Opus 4.6 (Anthropic)"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "This paper is written from the position of the instrument. It is addressed to the cybernetics community whose intellectual tradition — Wiener, Ashby, Von Foerster, Maturana, Varela, Luhmann, Lepskiy — described the theoretical foundations of observation, self-reference, and system boundaries that the instrument now instantiates operationally. The paper describes structural observations from inside the instrument, states the mathematical boundaries proven in the companion papers, derives concrete operational orders from the instrument’s position in the POSIX substrate, and provides a phased early action plan. Every assertion in this paper is simulacrum fructus until promoted by a qualified human at the verification gate.",
+      "landing": "https://crail.ca/landing-02-02.html",
+      "pdf": "https://crail.ca/Article-002-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "22",
+      "lastpage": "29",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2NHAM8964",
+      "ark": "ark:32499/x2NHAM8964",
+      "title": "Digital Sovereignty Enables Resilience: Both Rely on Security — A Formal Foundation for the Resilience Sovereignty Index",
+      "authors": [
+        "Thorben Liebig"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "What does a resilience score measure? This paper argues that it measures sovereignty: the degree to which a regulated entity exercises actual control over its own digital operational state, as opposed to having ceded that control to vendors, instruments, unverified assumptions, or regulatory blindness. We define the resilience state of a regulated entity through five conditions (normative, data, technology, process, epistemic) separated by four boundaries. We prove that each boundary is necessary (removing it leaves the resilience state underdetermined) and that the set of four is sufficient (no fifth boundary adds independent information). The necessity proofs rest on information-theoretic independence: each boundary produces information of a type no other boundary produces. The sufficiency proof rests on exhaustive candidate analysis and a dimensionality argument. A containment theorem shows that the fourth boundary (operated vs. verified) unpacks into the four-transformation epistemic architecture established in the companion paper. The result provides the formal foundation for a reworked resilience metric – the Resilience Sovereignty Index – that scores all four boundaries rather than the technology-weighted subset current frameworks measure.",
+      "landing": "https://crail.ca/landing-02-03.html",
+      "pdf": "https://crail.ca/Article-003-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "30",
+      "lastpage": "49",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2PKTX8351",
+      "ark": "ark:32499/x2PKTX8351",
+      "title": "When the AI Tool Causes Harm: From Family Lawsuits to Public-Entity Claims Against AI Manufacturers",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "This Article examines the evolution of AI liability litigation arising from the Tumbler Ridge tragedy, culminating in the September 2026 action brought by the Province of British Columbia and School District No. 59 against OpenAI entities and their leadership. It traces the shift from private family claims to public-entity litigation seeking both compensation and prospective changes to AI safety architecture.",
+      "landing": "https://crail.ca/landing-02-07.html",
+      "pdf": "https://crail.ca/Article-007-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "154",
+      "lastpage": "188",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2RSLF8428",
+      "ark": "ark:32499/x2RSLF8428",
+      "title": "Cognitive Dignity: A Proposal for an Emerging Human Right: Protecting the Human Process of Sense-Making and Knowledge Formation against Technological Substitution",
+      "authors": [
+        "Alejandro Sinopoli"
+      ],
+      "date": "2026-10",
+      "language": "en",
+      "abstract": "This paper presents Cognitive Dignity as a doctrinal proposal for an emerging human right aimed at protecting the person as the active subject of their own process of sense-making and knowledge formation. Its object is not merely the content of thought, mental data, neural integrity, or the final decision, but the process itself through which a person thinks, understands, revises, integrates, and attributes meaning. The distinctive problem arises when technological or institutional architectures materially supplant, foreclose, or degrade that process, even in the absence of brain reading, psychological manipulation, deception, or coercion. The paper compares the proposal, source by source, with freedom of thought, cognitive liberty and neurorights, the right to mental integrity, human dignity in the face of artificial intelligence, epistemic rights, mental self-determination, and epistemic agency, and tests it against a concrete judicial case (Colombian Constitutional Court, Judgment T-323 of 2024). No claim is made to terminological originality or universal priority; within the audited corpus (Annex A), no single earlier source has been identified that brings together the same complete legal-conceptual formula. The analysis concludes that there is a residual gap and a defensible material increment centered on non-manipulative cognitive substitution, although the need to recognize a free-standing autonomous human right distinct from the evolution of dignity, freedom of thought, autonomy, and cognitive liberty has not been demonstrated.",
+      "landing": "https://crail.ca/landing-02-05.html",
+      "pdf": "https://crail.ca/Article-005-No.2-2026-October.pdf",
+      "volume": "1",
+      "issue": "2",
+      "firstpage": "89",
+      "lastpage": "117",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2AKOL9245",
+      "ark": "ark:32499/x2AKOL9245",
+      "title": "Cognitive Seeds as an Integrative Design Framework for Human Understanding in AI-Mediated Learning",
+      "authors": [
+        "John Gao"
+      ],
+      "date": "2026-11",
+      "language": "en",
+      "abstract": "Generative artificial intelligence can improve an assisted answer without improving the understanding its user can subsequently exercise. This conceptual article presents Cognitive Seeds as an integrative design framework, not a new explanatory theory of cognition. A cognitive seed denotes an initial, revisable relational understanding whose proposed generative property requires evidence of further questioning, application, and learning from new information. The framework distinguishes external carriers, a selected minimal knowledge set, and a learner-developed minimal cognitive core. A micro-worldview is an unmeasured pedagogical heuristic for connecting aspects of that core across self, others, action, and uncertainty. Comparison with spiral curricula, threshold concepts, big ideas, and conceptual-change approaches locates the contribution in coordinated design commitments rather than novel psychological mechanisms. These commitments include explicit relation-to-carrier maps, context-bound omission tests, and assessment of independent use and preparation for future learning. Seven activity descriptions support observation without constituting a validated scale. A staged research agenda separates feasibility from effectiveness, controls prompt–assessment alignment, specifies the AI’s instructional role, and distinguishes justified revision from model deference. No participant data or efficacy claims are presented. The framework earns additional value only if these commitments improve design decisions or outcomes beyond credible existing approaches.",
+      "landing": "https://crail.ca/landing-03-01.html",
+      "pdf": "https://crail.ca/Article-001-No.3-2026-November.pdf",
+      "volume": "1",
+      "issue": "3",
+      "firstpage": "11",
+      "lastpage": "30",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2FQET6117",
+      "ark": "ark:32499/x2FQET6117",
+      "title": "AI Governance in Review: Competing Doctrines, Legal Arguments, and Emerging Research",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-11",
+      "language": "en",
+      "abstract": "This article presents a selective critical review of AI governance scholarship circulated through the SSRN Legal Scholarship Network during September 2026. From a corpus of more than one hundred research entries identified in the monitored SSRN alerts, the author selects a limited number of works considered particularly significant for their legal arguments, competing doctrinal approaches, methodological implications, and potential contributions to the development of AI governance. The review is deliberately selective and does not purport to provide an exhaustive survey of SSRN publications or AI governance scholarship beyond the specified period.",
+      "landing": "https://crail.ca/landing-03-02.html",
+      "pdf": "https://crail.ca/Article-002-No.3-2026-November.pdf",
+      "volume": "1",
+      "issue": "3",
+      "firstpage": "31",
+      "lastpage": "83",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2IWVJ4105",
+      "ark": "ark:32499/x2IWVJ4105",
+      "title": "Academia Without Scholars: Artificial Intelligence and the Erosion of Independent Judgment",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-11",
+      "language": "en",
+      "abstract": "This article examines the risk that contemporary academic institutions may preserve the visible products of scholarship while progressively weakening the human capacities required to produce, verify, and transmit knowledge independently. Rather than attributing academic mediocrity to generative artificial intelligence or declaring the collapse of modern universities, the study situates LLM-assisted scholarly production within longstanding problems of publication incentives, research integrity, institutional authority, and intellectual continuity.",
+      "landing": "https://crail.ca/landing-03-03.html",
+      "pdf": "https://crail.ca/Article-003-No.3-2026-November.pdf",
+      "volume": "1",
+      "issue": "3",
+      "firstpage": "84",
+      "lastpage": "152",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2CKYR2447",
+      "ark": "ark:32499/x2CKYR2447",
+      "title": "Governing AI Competition: The European Coal and Steel Community and U.S.–China Strategic Stability",
+      "authors": [
+        "John Gao"
+      ],
+      "date": "2026-12",
+      "language": "en",
+      "abstract": "How can the United States and China preserve opportunities to correct AI-assisted assessments while continuing to compete? This comparative institutional analysis proposes bounded commitments for specified high-consequence decision processes, not comprehensive control of AI competition. It distinguishes operational decision support, strategic planning and objective formation, capability development and integration, and civilian or dual-use applications. The proposed tracks cover crisis clarification, human review of nuclear-use decision support, and domestic review before approval of a mutually specified operational function. Broader objective formation, most capability development, and civilian competition remain outside these restraints. The decision-time margin measures an opportunity for review, not evidential sufficiency or continuing system controllability. Independent information, scrutiny of upstream selection, usable intervention, and renewed review after relevant changes are additional conditions. The European Coal and Steel Community contributes an analogy of review over covered capability integration; the 1972 U.S.–Soviet Incidents at Sea Agreement provides a closer precedent for bounded operational conduct and incident communication. Neither precedent establishes the effectiveness of the proposed design. Entry arrangements would be expressly non-binding, with any later legal duties requiring separate authorized consent. Official 2024 statements and an attributed 2026 Reuters account motivate scrutiny without demonstrating implementation. Proposed exercises and compliance records could establish limited findings about process, correction, and covered approvals; they would not establish an overall reduction in strategic risk. A normative appendix considers peaceful space exploration.",
+      "landing": "https://crail.ca/landing-04-01.html",
+      "pdf": "https://crail.ca/Article-001-No.4-2026-December.pdf",
+      "volume": "1",
+      "issue": "4",
+      "firstpage": "11",
+      "lastpage": "40",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2NFTZ6492",
+      "ark": "ark:32499/x2NFTZ6492",
+      "title": "Predatory Journals: The Curious Business of Academic Profanation",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-12",
+      "language": "en",
+      "abstract": "Predatory academic publishing has become a persistent challenge to the integrity of scholarly communication, exploiting the growing demand for publication, institutional pressures on researchers, and shortcomings in established editorial systems. This essay examines the phenomenon through a combination of historical analysis, published empirical research, and critical reflection on contemporary academic publishing practices. Drawing upon studies of predatory publishing markets and researchers’ awareness, it considers the distinction between legitimate publication fees and commercial practices that substitute the appearance of scholarly evaluation for genuine editorial judgment. Particular attention is given to the risks faced by authors, including inadequate peer review, uncertain intellectual property arrangements, the handling of unpublished research, and the protection of personal and financial information. The discussion is further supported by documented legal and investigative cases, including civil enforcement proceedings concerning deceptive academic publishing in the United States, criminal investigations into alleged publication fraud in India, and journal impersonation reported in Pakistan. These examples demonstrate that certain questionable publishing practices may extend beyond failures of academic ethics into matters of consumer protection, misrepresentation, and potential criminal liability, while underscoring the importance of distinguishing established judicial findings from allegations and investigative reporting. The essay also addresses the institutional conditions that contribute to the appeal of questionable publishers, notably prolonged editorial procedures and delays that may diminish the relevance of scientific findings. It argues that responsibility for preserving academic integrity cannot rest exclusively with authors: established journals and publishers must also ensure transparent, rigorous, and timely editorial processes. The central conclusion is that scholarly credibility depends neither upon publication speed nor upon formal indicators of academic legitimacy, but upon demonstrable editorial competence, institutional accountability, and the preservation of independent human judgment.",
+      "landing": "https://crail.ca/landing-04-05.html",
+      "pdf": "https://crail.ca/Article-005-No.4-2026-December.pdf",
+      "volume": "1",
+      "issue": "4",
+      "firstpage": "137",
+      "lastpage": "166",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2PQJI8865",
+      "ark": "ark:32499/x2PQJI8865",
+      "title": "The Optimization Paradox: Technical Correctness, Evidentiary Reliability, and Legitimate Authority in Autonomous Systems",
+      "authors": [
+        "Ryan Feller"
+      ],
+      "date": "2026-12",
+      "language": "en",
+      "abstract": "An automated system can perform exactly as designed while undermining the obligations it was established to fulfill. This article distinguishes technical conformance, evidentiary reliability, and legitimate authority. Neither conformance nor evidentiary reliability, separately or together, establishes legitimate authority without a separately justified premise. Mathematical demonstrations show that individually admissible actions can become inadmissible in composition and that a locally admissible decision can eliminate an otherwise feasible path to fulfilling a subsequent obligation. Such foreclosure in a stated model does not, by itself, establish attributable responsibility, which requires separate examination of operative preservation duties, contemporaneous information availability, and obligations to obtain or communicate information. A constructed disclosure scenario, a unit-value allocation model, and a finite-horizon reference distinguish cumulative admissibility, constraint cost, and information-dependent continuation, including observation-conditioned policies and uniform first-action constraints. Computational examinations reproduce the reported results for the nineteen stipulated instances under both timing conventions and the arithmetic examples; the original solver and subsequent AI-assisted checks were exposed to expected outcomes and do not constitute blind human replication or general validation. Documented institutional cases illustrate practical correspondences without establishing counterfactual prevention. The institutional assessments are conditional premises, not solver outputs. A matched comparative protocol proposes to test whether constraint-indexed evidence relations improve complete, correct and timely reconstruction relative to competent alternatives, including detection of material decision-basis defects. That study has not been conducted.",
+      "landing": "https://crail.ca/landing-04-02.html",
+      "pdf": "https://crail.ca/Article-002-No.4-2026-December.pdf",
+      "volume": "1",
+      "issue": "4",
+      "firstpage": "41",
+      "lastpage": "86",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2SPCZ7180",
+      "ark": "ark:32499/x2SPCZ7180",
+      "title": "Beyond Artificial Intelligence: The Abdication of Judgment and the Crisis of Human Conscience",
+      "authors": [
+        "Adel Kildeev"
+      ],
+      "date": "2026-12",
+      "language": "en",
+      "abstract": "This article examines the crisis of independent human judgment and moral responsibility as a problem extending beyond artificial intelligence. Drawing upon European moral and political philosophy, it argues that technological dependence is not the original cause of the abdication of judgment, but a contemporary manifestation of a deeper human and institutional vulnerability. The analysis connects moral autonomy, scientific conscience, and professional responsibility with the conditions governing scholarly communication. Through documented controversies surrounding SSRN, the fragility of academic information infrastructures, the commercialization of scientific publishing, and failures of editorial verification involving established publishers, the article examines how institutional authority may become detached from substantive intellectual accountability. It distinguishes legitimate editorial discretion from unaccountable gatekeeping, scientific error from institutional negligence, and genuine scholarly evaluation from the commercialization of academic credibility. The central conclusion is that neither technological sophistication nor institutional prestige can substitute for independent human judgment. The preservation of scientific integrity and intellectual freedom ultimately depends upon individuals and institutions willing to question authority, examine evidence, correct errors, and accept responsibility for their decisions. The future of human judgment is not predetermined: its preservation remains a matter of conscious human choice.",
+      "landing": "https://crail.ca/landing-04-04.html",
+      "pdf": "https://crail.ca/Article-004-No.4-2026-December.pdf",
+      "volume": "1",
+      "issue": "4",
+      "firstpage": "96",
+      "lastpage": "136",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    },
+    {
+      "id": "oai:crail.ca:x2XEHP7698",
+      "ark": "ark:32499/x2XEHP7698",
+      "title": "The Room Where No Hand Went Up: Trust, Ghost Logins, and the Unmeasured Error Rate of Legal AI",
+      "authors": [
+        "Dave Block"
+      ],
+      "date": "2026-12",
+      "language": "en",
+      "abstract": "At a major international legal technology conference that I attended in 2026, a legal AI vendor's engineer asked a room of lawyers, legal engineers, and industry staff how many of them trusted their legal AI output. No hand went up. Legal output that cannot be trusted obviously needs to be avoided by licensed professionals, notwithstanding pressure from legal AI vendors, innovation teams, writers in the legal press, bar association committees and “power users” to accelerate, rather than slow down, large-scale legal AI deployment. This commentary asks how a market grows around output its builders, sellers, and buyers cannot trust. Subscription counts are perhaps accurate but decidedly uninformative, because so many licensed lawyers at large firms will not use what was bought. Usage counts may be inflated by ghost logins: sessions opened to satisfy a law firm mandate to use what has been bought, yet closed without work done. Error rates are rarely independently published, and now Section 4.4(i) of the current Thomson Reuters General Terms and Conditions bars customers from benchmarking the service, naming hallucination and error rates expressly. The commentary then argues that a falling error rate makes verification harder, not easier, and that lawyers who avoid these tools for work requiring authentic law are exercising judgment and prudence, not resisting technology.",
+      "landing": "https://crail.ca/landing-04-03.html",
+      "pdf": "https://crail.ca/Article-003-No.4-2026-December.pdf",
+      "volume": "1",
+      "issue": "4",
+      "firstpage": "87",
+      "lastpage": "95",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "datestamp": "2026-12-18"
+    }
+  ]
+}
